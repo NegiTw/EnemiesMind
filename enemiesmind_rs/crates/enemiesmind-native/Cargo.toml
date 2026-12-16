@@ -1,0 +1,24 @@
+[package]
+name = "enemiesmind-native"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Pure-Rust C-ABI inference and 1-ply FairIntel Lookahead DLL for EnemiesMind v0.1.0 (zero Python, zero PyTorch)."
+publish = false
+
+[lib]
+name = "enemiesmind_native"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+sts2-core = { workspace = true }
+sts2-content = { workspace = true }
+sts2-wire = { workspace = true }
+sts2-workbench = { path = "../sts2-workbench", default-features = false, features = ["e2e"] }
+sts2-e2e = { path = "../sts2-e2e" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+crc32fast = { workspace = true }
+rayon = { workspace = true }
+rand = { workspace = true }
+rand_xoshiro = { workspace = true }

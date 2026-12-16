@@ -1,0 +1,1290 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EnemiesMind — Preview 10 Animasi Banner #6 (AMBUSH!)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --crimson-dark: #6e0f0f;
+      --crimson-mid: #b91c1c;
+      --crimson-bright: #ef233c;
+      --crimson-deep: #7f1d1d;
+      --ivory-sub: #d9cfbe;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #07080a;
+      color: #e5e7eb;
+      margin: 0;
+      overflow-x: hidden;
+    }
+
+    /* =========================================================
+       SIMULATED SLAY THE SPIRE 2 DARK COMBAT ARENA BACKGROUNDS
+       ========================================================= */
+    .bg-arena-dark {
+      background:
+        radial-gradient(ellipse 80% 55% at 50% 42%, rgba(28, 38, 42, 0.55) 0%, rgba(10, 12, 16, 0.92) 68%, #050608 100%),
+        linear-gradient(180deg, #0d1216 0%, #0a0c10 55%, #121014 100%);
+      position: relative;
+    }
+
+    .bg-arena-dark::before {
+      /* Subtle distant spire pillars / dungeon floor atmosphere */
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 22% 72%, rgba(45, 70, 62, 0.14) 0%, transparent 40%),
+        radial-gradient(circle at 78% 68%, rgba(72, 28, 32, 0.14) 0%, transparent 42%),
+        linear-gradient(180deg, transparent 62%, rgba(0, 0, 0, 0.65) 100%);
+      pointer-events: none;
+    }
+
+    .bg-pure-black {
+      background: #030304;
+      position: relative;
+    }
+
+    /* =========================================================
+       CORE BANNER #6 VISUAL FIDELITY (BOXLESS, SMOKY, CRIMSON)
+       ========================================================= */
+    .banner6-root {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      overflow: hidden;
+      user-select: none;
+    }
+
+    /* Wide, soft, pitch-black smoky horizontal mist band — NO boxes, NO borders */
+    .b6-smoke-band {
+      position: absolute;
+      left: -8%;
+      right: -8%;
+      height: 56%;
+      background:
+        radial-gradient(ellipse 68% 54% at 50% 50%,
+          rgba(2, 2, 3, 0.96) 0%,
+          rgba(4, 3, 4, 0.88) 42%,
+          rgba(6, 4, 5, 0.52) 68%,
+          rgba(0, 0, 0, 0) 100%);
+      filter: blur(8px);
+      opacity: 0;
+      will-change: transform, opacity, filter;
+    }
+
+    /* Subtle secondary smoke wisps */
+    .b6-smoke-wisp {
+      position: absolute;
+      left: -12%;
+      right: -12%;
+      height: 36%;
+      background:
+        radial-gradient(ellipse 52% 48% at 38% 48%, rgba(0, 0, 0, 0.82) 0%, transparent 72%),
+        radial-gradient(ellipse 52% 48% at 64% 52%, rgba(18, 2, 4, 0.65) 0%, transparent 72%);
+      filter: blur(14px);
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+
+    /* Lightweight ember canvas inside banner */
+    .b6-embers {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 4;
+    }
+
+    /* Content stack */
+    .b6-content {
+      position: relative;
+      z-index: 5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      width: 100%;
+      padding: 0 6%;
+      will-change: transform, opacity, filter;
+    }
+
+    /* Title wrapper for ghost echoes / slash / stagger */
+    .b6-title-wrap {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+    }
+
+    /* Massive, razor-sharp, distressed crimson blood-red serif title 'AMBUSH!' */
+    .b6-title {
+      font-family: 'Cinzel', Georgia, serif;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      /* Deep blood-red to bright crimson gradient — strictly CRIMSON RED */
+      background: linear-gradient(
+        180deg,
+        #ef233c 0%,
+        #c81d25 28%,
+        #b91c1c 56%,
+        #7f1d1d 84%,
+        #6e0f0f 100%
+      );
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      /* Crisp dark drop-shadow + faint crimson outer glow + subtle stone chiseled bevel */
+      filter:
+        drop-shadow(0 2px 0 rgba(35, 3, 5, 0.95))
+        drop-shadow(0 5px 12px rgba(0, 0, 0, 0.95))
+        drop-shadow(0 0 18px rgba(220, 38, 38, 0.42));
+      opacity: 0;
+      will-change: transform, opacity, letter-spacing, filter, clip-path;
+      position: relative;
+    }
+
+    /* Stage vs Mini-Card font scaling */
+    .stage-main .b6-title {
+      font-size: clamp(2.4rem, 6.2vw, 4.9rem);
+    }
+    .stage-mini .b6-title {
+      font-size: clamp(1.35rem, 2.5vw, 2.05rem);
+    }
+
+    /* Individual letter spans for #8 Staggered Tactical Stamp */
+    .b6-char {
+      display: inline-block;
+      background: linear-gradient(
+        180deg,
+        #ef233c 0%,
+        #c81d25 28%,
+        #b91c1c 56%,
+        #7f1d1d 84%,
+        #6e0f0f 100%
+      );
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      will-change: transform, opacity, filter;
+    }
+
+    /* Ghost echoes for #4 Phantom Converge */
+    .b6-ghost {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cinzel', Georgia, serif;
+      font-weight: 900;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(239, 35, 60, 0.55);
+      filter: blur(2px) drop-shadow(0 0 14px rgba(239, 35, 60, 0.65));
+      opacity: 0;
+      pointer-events: none;
+      will-change: transform, opacity;
+    }
+    .stage-main .b6-ghost {
+      font-size: clamp(2.4rem, 6.2vw, 4.9rem);
+    }
+    .stage-mini .b6-ghost {
+      font-size: clamp(1.35rem, 2.5vw, 2.05rem);
+    }
+
+    /* Razor-thin glowing blood-red horizontal divider line */
+    .b6-divider {
+      height: 2px;
+      width: min(62%, 440px);
+      margin-top: 0.42em;
+      margin-bottom: 0.52em;
+      background: linear-gradient(
+        90deg,
+        rgba(110, 15, 15, 0) 0%,
+        rgba(185, 28, 28, 0.65) 22%,
+        rgba(239, 35, 60, 1) 50%,
+        rgba(185, 28, 28, 0.65) 78%,
+        rgba(110, 15, 15, 0) 100%
+      );
+      box-shadow:
+        0 0 10px rgba(239, 35, 60, 0.78),
+        0 0 22px rgba(185, 28, 28, 0.48);
+      opacity: 0;
+      transform-origin: center center;
+      will-change: transform, opacity, filter;
+    }
+    .stage-mini .b6-divider {
+      height: 1.5px;
+      width: 68%;
+      margin-top: 0.3rem;
+      margin-bottom: 0.35rem;
+    }
+
+    /* Pale-ivory serif subtitle: 'FairIntel 14C / 5R • 1/3' */
+    .b6-subtitle {
+      font-family: 'Cinzel', Georgia, serif;
+      font-weight: 700;
+      color: var(--ivory-sub);
+      letter-spacing: 0.12em;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.98), 0 0 10px rgba(0, 0, 0, 0.9);
+      opacity: 0;
+      will-change: transform, opacity;
+    }
+    .stage-main .b6-subtitle {
+      font-size: clamp(0.75rem, 1.35vw, 1.05rem);
+    }
+    .stage-mini .b6-subtitle {
+      font-size: clamp(0.55rem, 0.9vw, 0.72rem);
+    }
+
+    /* Peripheral Crimson Vignette for #9 */
+    .b6-edge-vignette {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 3;
+      box-shadow: inset 0 0 90px 28px rgba(153, 27, 27, 0.75);
+      opacity: 0;
+      will-change: opacity;
+    }
+    .stage-mini .b6-edge-vignette {
+      box-shadow: inset 0 0 36px 12px rgba(153, 27, 27, 0.78);
+    }
+
+    /* =========================================================
+       ANIMATION 1: DARK SOULS DREAD (2.1s)
+       ========================================================= */
+    .anim-1 .b6-smoke-band { animation: a1-smoke 2.1s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .anim-1 .b6-smoke-wisp { animation: a1-wisp 2.1s ease-out forwards; }
+    .anim-1 .b6-title { animation: a1-title 2.1s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    .anim-1 .b6-divider { animation: a1-line 2.1s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .anim-1 .b6-subtitle { animation: a1-sub 2.1s ease-out forwards; }
+
+    @keyframes a1-smoke {
+      0% { opacity: 0; transform: scaleY(0.72); }
+      18% { opacity: 0.95; transform: scaleY(1); }
+      78% { opacity: 0.95; transform: scaleY(1.04); }
+      100% { opacity: 0; transform: scaleY(1.12); }
+    }
+    @keyframes a1-wisp {
+      0% { opacity: 0; transform: translateX(-3%) scale(0.95); }
+      25% { opacity: 0.75; }
+      78% { opacity: 0.65; transform: translateX(3%) scale(1.04); }
+      100% { opacity: 0; transform: translateX(6%) scale(1.08); }
+    }
+    @keyframes a1-title {
+      0% { opacity: 0; letter-spacing: 0.06em; transform: scale(0.94); filter: blur(4px) drop-shadow(0 5px 12px rgba(0,0,0,0.95)); }
+      22% { opacity: 1; letter-spacing: 0.14em; transform: scale(1); filter: blur(0px) drop-shadow(0 2px 0 rgba(35,3,5,0.95)) drop-shadow(0 5px 12px rgba(0,0,0,0.95)) drop-shadow(0 0 20px rgba(220,38,38,0.48)); }
+      78% { opacity: 1; letter-spacing: 0.23em; transform: scale(1.03); filter: blur(0px) drop-shadow(0 2px 0 rgba(35,3,5,0.95)) drop-shadow(0 5px 12px rgba(0,0,0,0.95)) drop-shadow(0 0 22px rgba(239,35,60,0.55)); }
+      100% { opacity: 0; letter-spacing: 0.29em; transform: scale(1.06); filter: blur(5px); }
+    }
+    @keyframes a1-line {
+      0%, 10% { opacity: 0; transform: scaleX(0); }
+      28% { opacity: 1; transform: scaleX(1); }
+      78% { opacity: 1; transform: scaleX(1.05); }
+      100% { opacity: 0; transform: scaleX(0.4); }
+    }
+    @keyframes a1-sub {
+      0%, 16% { opacity: 0; transform: translateY(6px); }
+      32% { opacity: 0.95; transform: translateY(0); }
+      78% { opacity: 0.95; transform: translateY(0); }
+      100% { opacity: 0; transform: translateY(-3px); }
+    }
+
+    /* =========================================================
+       ANIMATION 2: HEAVY SLAM & SHAKE (1.9s)
+       ========================================================= */
+    .anim-2 .b6-smoke-band { animation: a2-smoke 1.9s ease-out forwards; }
+    .anim-2 .b6-content { animation: a2-shake 1.9s linear forwards; }
+    .anim-2 .b6-title { animation: a2-title 1.9s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    .anim-2 .b6-divider { animation: a2-line 1.9s ease-out forwards; }
+    .anim-2 .b6-subtitle { animation: a2-sub 1.9s ease-out forwards; }
+
+    @keyframes a2-smoke {
+      0% { opacity: 0; transform: scaleY(0.5); }
+      8% { opacity: 0.98; transform: scaleY(1.06); }
+      18% { transform: scaleY(1); }
+      82% { opacity: 0.95; }
+      100% { opacity: 0; }
+    }
+    @keyframes a2-title {
+      0% { opacity: 0; transform: scale(1.75); filter: blur(4px); }
+      7% { opacity: 1; transform: scale(0.97); filter: blur(0) drop-shadow(0 0 28px rgba(239,35,60,0.9)); }
+      12% { transform: scale(1.02); }
+      16% { transform: scale(1); filter: drop-shadow(0 2px 0 rgba(35,3,5,0.95)) drop-shadow(0 5px 12px rgba(0,0,0,0.95)) drop-shadow(0 0 18px rgba(220,38,38,0.45)); }
+      82% { opacity: 1; transform: scale(1); }
+      100% { opacity: 0; transform: scale(0.96); }
+    }
+    @keyframes a2-shake {
+      0%, 6% { transform: translate(0, 0); }
+      8% { transform: translate(-6px, 4px); }
+      10% { transform: translate(5px, -4px); }
+      12% { transform: translate(-4px, -2px); }
+      14% { transform: translate(3px, 2px); }
+      16% { transform: translate(-2px, 1px); }
+      18%, 100% { transform: translate(0, 0); }
+    }
+    @keyframes a2-line {
+      0%, 6% { opacity: 0; transform: scaleX(0); filter: brightness(2); }
+      11% { opacity: 1; transform: scaleX(1.12); filter: brightness(1.8); }
+      18% { opacity: 1; transform: scaleX(1); filter: brightness(1); }
+      82% { opacity: 1; transform: scaleX(1); }
+      100% { opacity: 0; transform: scaleX(0.8); }
+    }
+    @keyframes a2-sub {
+      0%, 10% { opacity: 0; transform: translateY(5px); }
+      20% { opacity: 1; transform: translateY(0); }
+      82% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+
+    /* =========================================================
+       ANIMATION 3: RAZOR CRIMSON SLASH (1.95s)
+       ========================================================= */
+    .anim-3 .b6-smoke-band { animation: a3-smoke 1.95s ease-out forwards; }
+    .anim-3 .b6-divider { animation: a3-slash 1.95s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    .anim-3 .b6-title { animation: a3-title 1.95s cubic-bezier(0.2, 0.9, 0.25, 1) forwards; }
+    .anim-3 .b6-subtitle { animation: a3-sub 1.95s ease-out forwards; }
+
+    @keyframes a3-smoke {
+      0% { opacity: 0; }
+      12% { opacity: 0.96; }
+      80% { opacity: 0.94; }
+      100% { opacity: 0; }
+    }
+    @keyframes a3-slash {
+      0% { opacity: 0; transform: scaleX(0) translateX(-40%); filter: brightness(2.4); }
+      9% { opacity: 1; transform: scaleX(1.25) translateX(0%); filter: brightness(2.4); }
+      18% { opacity: 1; transform: scaleX(1); filter: brightness(1.1); }
+      80% { opacity: 1; transform: scaleX(1); }
+      100% { opacity: 0; transform: scaleX(0); }
+    }
+    @keyframes a3-title {
+      0%, 9% { opacity: 0; clip-path: inset(100% 0 0 0); transform: translateY(10px); }
+      22% { opacity: 1; clip-path: inset(0 0 0 0); transform: translateY(0); filter: drop-shadow(0 2px 0 rgba(35,3,5,0.95)) drop-shadow(0 5px 12px rgba(0,0,0,0.95)) drop-shadow(0 0 22px rgba(239,35,60,0.55)); }
+      80% { opacity: 1; clip-path: inset(0 0 0 0); transform: translateY(0); }
+      100% { opacity: 0; clip-path: inset(0 0 100% 0); transform: translateY(-6px); }
+    }
+    @keyframes a3-sub {
+      0%, 12% { opacity: 0; clip-path: inset(0 0 100% 0); transform: translateY(-6px); }
+      26% { opacity: 1; clip-path: inset(0 0 0 0); transform: translateY(0); }
+      80% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+
+    /* =========================================================
+       ANIMATION 4: PHANTOM CONVERGE (2.0s)
+       ========================================================= */
+    .anim-4 .b6-smoke-band { animation: a4-smoke 2.0s ease-out forwards; }
+    .anim-4 .b6-ghost-left { animation: a4-ghost-l 2.0s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    .anim-4 .b6-ghost-right { animation: a4-ghost-r 2.0s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    .anim-4 .b6-title { animation: a4-title 2.0s ease-out forwards; }
+    .anim-4 .b6-divider { animation: a4-line 2.0s ease-out forwards; }
+    .anim-4 .b6-subtitle { animation: a4-sub 2.0s ease-out forwards; }
+
+    @keyframes a4-smoke {
+      0% { opacity: 0; }
+      16% { opacity: 0.96; }
+      80% { opacity: 0.94; }
+      100% { opacity: 0; }
+    }
+    @keyframes a4-ghost-l {
+      0% { opacity: 0; transform: translateX(-34%); }
+      12% { opacity: 0.72; }
+      20% { opacity: 0.9; transform: translateX(0%); }
+      28% { opacity: 0; transform: translateX(2%); }
+      100% { opacity: 0; }
+    }
+    @keyframes a4-ghost-r {
+      0% { opacity: 0; transform: translateX(34%); }
+      12% { opacity: 0.72; }
+      20% { opacity: 0.9; transform: translateX(0%); }
+      28% { opacity: 0; transform: translateX(-2%); }
+      100% { opacity: 0; }
+    }
+    @keyframes a4-title {
+      0%, 17% { opacity: 0; transform: scale(1.08); }
+      21% { opacity: 1; transform: scale(1); filter: drop-shadow(0 0 30px rgba(239,35,60,0.95)); }
+      32% { filter: drop-shadow(0 2px 0 rgba(35,3,5,0.95)) drop-shadow(0 5px 12px rgba(0,0,0,0.95)) drop-shadow(0 0 18px rgba(220,38,38,0.45)); }
+      80% { opacity: 1; }
+      100% { opacity: 0; filter: blur(4px); }
+    }
+    @keyframes a4-line {
+      0%, 18% { opacity: 0; transform: scaleX(0); }
+      25% { opacity: 1; transform: scaleX(1.06); filter: brightness(1.7); }
+      34% { transform: scaleX(1); filter: brightness(1); }
+      80% { opacity: 1; }
+      100% { opacity: 0; transform: scaleX(0.3); }
+    }
+    @keyframes a4-sub {
+      0%, 22% { opacity: 0; transform: translateY(4px); }
+      34% { opacity: 1; transform: translateY(0); }
+      80% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+
+    /* =========================================================
+       ANIMATION 5: CRIMSON HEARTBEAT (2.05s)
+       ========================================================= */
+    .anim-5 .b6-smoke-band { animation: a5-smoke 2.05s ease-out forwards; }
+    .anim-5 .b6-title { animation: a5-title 2.05s ease-out forwards; }
+    .anim-5 .b6-divider { animation: a5-line 2.05s ease-out forwards; }
+    .anim-5 .b6-subtitle { animation: a5-sub 2.05s ease-out forwards; }
+
+    @keyframes a5-smoke {
+      0% { opacity: 0; transform: scaleY(0.8); }
+      12% { opacity: 0.96; transform: scaleY(1); }
+      80% { opacity: 0.94; }
+      100% { opacity: 0; }
+    }
+    @keyframes a5-title {
+      0% { opacity: 0; transform: scale(0.9); }
+      14% { opacity: 1; transform: scale(1); }
+      /* Lub */
+      26% { transform: scale(1.09); filter: drop-shadow(0 0 28px rgba(239,35,60,0.9)); }
+      34% { transform: scale(0.99); filter: drop-shadow(0 2px 0 rgba(35,3,5,0.95)) drop-shadow(0 5px 12px rgba(0,0,0,0.95)) drop-shadow(0 0 14px rgba(185,28,28,0.4)); }
+      /* Dub */
+      44% { transform: scale(1.06); filter: drop-shadow(0 0 24px rgba(239,35,60,0.8)); }
+      54% { transform: scale(1); filter: drop-shadow(0 2px 0 rgba(35,3,5,0.95)) drop-shadow(0 5px 12px rgba(0,0,0,0.95)) drop-shadow(0 0 18px rgba(220,38,38,0.45)); }
+      82% { opacity: 1; transform: scale(1); }
+      100% { opacity: 0; transform: scale(0.95); }
+    }
+    @keyframes a5-line {
+      0% { opacity: 0; transform: scaleX(0); }
+      16% { opacity: 1; transform: scaleX(1); }
+      26% { transform: scaleX(1.12); filter: brightness(1.9); }
+      34% { transform: scaleX(1); filter: brightness(1); }
+      44% { transform: scaleX(1.08); filter: brightness(1.6); }
+      54% { transform: scaleX(1); filter: brightness(1); }
+      82% { opacity: 1; }
+      100% { opacity: 0; transform: scaleX(0.5); }
+    }
+    @keyframes a5-sub {
+      0%, 12% { opacity: 0; }
+      24% { opacity: 0.95; }
+      82% { opacity: 0.95; }
+      100% { opacity: 0; }
+    }
+
+    /* =========================================================
+       ANIMATION 6: SHADOW VEIL PARTING (2.1s)
+       ========================================================= */
+    .anim-6 .b6-smoke-band { animation: a6-smoke 2.1s ease-out forwards; }
+    .anim-6 .b6-smoke-wisp { animation: a6-wisp 2.1s ease-out forwards; }
+    .anim-6 .b6-title { animation: a6-title 2.1s ease-out forwards; }
+    .anim-6 .b6-divider { animation: a6-line 2.1s ease-out forwards; }
+    .anim-6 .b6-subtitle { animation: a6-sub 2.1s ease-out forwards; }
+
+    @keyframes a6-smoke {
+      0% { opacity: 0; transform: scaleX(0.25); }
+      22% { opacity: 0.97; transform: scaleX(1.04); }
+      78% { opacity: 0.95; transform: scaleX(1.1); }
+      100% { opacity: 0; transform: scaleX(1.18); }
+    }
+    @keyframes a6-wisp {
+      0% { opacity: 0; transform: scaleX(0.4); }
+      25% { opacity: 0.85; transform: scaleX(1.1); }
+      78% { opacity: 0.5; transform: scaleX(1.3); }
+      100% { opacity: 0; }
+    }
+    @keyframes a6-title {
+      0% { opacity: 0; filter: brightness(0.15) blur(3px); transform: scale(0.96); }
+      18% { opacity: 0.85; filter: brightness(0.45) blur(1px); }
+      36% { opacity: 1; filter: brightness(1.18) drop-shadow(0 2px 0 rgba(35,3,5,0.95)) drop-shadow(0 5px 12px rgba(0,0,0,0.95)) drop-shadow(0 0 24px rgba(239,35,60,0.65)); transform: scale(1); }
+      78% { opacity: 1; filter: brightness(1) drop-shadow(0 2px 0 rgba(35,3,5,0.95)) drop-shadow(0 5px 12px rgba(0,0,0,0.95)) drop-shadow(0 0 18px rgba(220,38,38,0.45)); }
+      100% { opacity: 0; filter: brightness(0.2) blur(4px); }
+    }
+    @keyframes a6-line {
+      0%, 14% { opacity: 0; transform: scaleX(0); }
+      34% { opacity: 1; transform: scaleX(1); }
+      78% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    @keyframes a6-sub {
+      0%, 24% { opacity: 0; transform: translateY(4px); }
+      40% { opacity: 0.95; transform: translateY(0); }
+      78% { opacity: 0.95; }
+      100% { opacity: 0; }
+    }
+
+    /* =========================================================
+       ANIMATION 7: CENTER-OUT IGNITION (2.0s)
+       ========================================================= */
+    .anim-7 .b6-smoke-band { animation: a7-smoke 2.0s ease-out forwards; }
+    .anim-7 .b6-divider { animation: a7-line 2.0s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    .anim-7 .b6-title { animation: a7-title 2.0s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .anim-7 .b6-subtitle { animation: a7-sub 2.0s ease-out forwards; }
+
+    @keyframes a7-smoke {
+      0% { opacity: 0; }
+      14% { opacity: 0.96; }
+      80% { opacity: 0.94; }
+      100% { opacity: 0; }
+    }
+    @keyframes a7-line {
+      0% { opacity: 0; transform: scaleX(0); filter: brightness(2.4); }
+      14% { opacity: 1; transform: scaleX(1.06); filter: brightness(2); }
+      26% { transform: scaleX(1); filter: brightness(1); }
+      80% { opacity: 1; }
+      100% { opacity: 0; transform: scaleX(0); }
+    }
+    @keyframes a7-title {
+      0%, 6% { opacity: 0; clip-path: inset(0 50% 0 50%); filter: brightness(1.8); }
+      26% { opacity: 1; clip-path: inset(0 0% 0 0%); filter: brightness(1.15) drop-shadow(0 2px 0 rgba(35,3,5,0.95)) drop-shadow(0 5px 12px rgba(0,0,0,0.95)) drop-shadow(0 0 24px rgba(239,35,60,0.65)); }
+      80% { opacity: 1; clip-path: inset(0 0% 0 0%); filter: brightness(1) drop-shadow(0 2px 0 rgba(35,3,5,0.95)) drop-shadow(0 5px 12px rgba(0,0,0,0.95)) drop-shadow(0 0 18px rgba(220,38,38,0.45)); }
+      100% { opacity: 0; clip-path: inset(0 45% 0 45%); }
+    }
+    @keyframes a7-sub {
+      0%, 16% { opacity: 0; clip-path: inset(0 40% 0 40%); }
+      32% { opacity: 0.96; clip-path: inset(0 0% 0 0%); }
+      80% { opacity: 0.96; }
+      100% { opacity: 0; }
+    }
+
+    /* =========================================================
+       ANIMATION 8: STAGGERED TACTICAL STAMP (2.0s)
+       ========================================================= */
+    .anim-8 .b6-smoke-band { animation: a8-smoke 2.0s ease-out forwards; }
+    .anim-8 .b6-content { animation: a8-shake 2.0s linear forwards; }
+    .anim-8 .b6-title { opacity: 1; }
+    .anim-8 .b6-char {
+      opacity: 0;
+      animation: a8-char 1.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .anim-8 .b6-divider { animation: a8-line 2.0s ease-out forwards; }
+    .anim-8 .b6-subtitle { animation: a8-sub 2.0s ease-out forwards; }
+
+    @keyframes a8-smoke {
+      0% { opacity: 0; }
+      10% { opacity: 0.96; }
+      82% { opacity: 0.94; }
+      100% { opacity: 0; }
+    }
+    @keyframes a8-char {
+      0% { opacity: 0; transform: scale(1.45) translateY(-6px); filter: brightness(2.2); }
+      9% { opacity: 1; transform: scale(1) translateY(0); filter: brightness(1.3); }
+      18% { filter: brightness(1); }
+      82% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    @keyframes a8-shake {
+      0%, 12% { transform: translate(0, 0); }
+      14% { transform: translate(4px, -2px); }
+      16% { transform: translate(-3px, 2px); }
+      18% { transform: translate(2px, -1px); }
+      20%, 100% { transform: translate(0, 0); }
+    }
+    @keyframes a8-line {
+      0%, 12% { opacity: 0; transform: scaleX(0); }
+      22% { opacity: 1; transform: scaleX(1); }
+      82% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    @keyframes a8-sub {
+      0%, 18% { opacity: 0; transform: translateY(4px); }
+      28% { opacity: 0.96; transform: translateY(0); }
+      82% { opacity: 0.96; }
+      100% { opacity: 0; }
+    }
+
+    /* =========================================================
+       ANIMATION 9: PERIPHERAL AMBUSH VIGNETTE (2.1s)
+       ========================================================= */
+    .anim-9 .b6-edge-vignette { animation: a9-edge 2.1s ease-out forwards; }
+    .anim-9 .b6-smoke-band { animation: a9-smoke 2.1s ease-out forwards; }
+    .anim-9 .b6-title { animation: a9-title 2.1s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+    .anim-9 .b6-divider { animation: a9-line 2.1s ease-out forwards; }
+    .anim-9 .b6-subtitle { animation: a9-sub 2.1s ease-out forwards; }
+
+    @keyframes a9-edge {
+      0% { opacity: 0; }
+      10% { opacity: 0.95; }
+      24% { opacity: 0.45; }
+      38% { opacity: 0.85; }
+      78% { opacity: 0.35; }
+      100% { opacity: 0; }
+    }
+    @keyframes a9-smoke {
+      0% { opacity: 0; transform: scaleY(0.85); }
+      12% { opacity: 0.96; transform: scaleY(1); }
+      80% { opacity: 0.94; }
+      100% { opacity: 0; }
+    }
+    @keyframes a9-title {
+      0% { opacity: 0; transform: scale(0.9); letter-spacing: 0.08em; }
+      16% { opacity: 1; transform: scale(0.95); letter-spacing: 0.12em; }
+      80% { opacity: 1; transform: scale(1.06); letter-spacing: 0.21em; }
+      100% { opacity: 0; transform: scale(1.1); letter-spacing: 0.25em; }
+    }
+    @keyframes a9-line {
+      0%, 8% { opacity: 0; transform: scaleX(0); }
+      22% { opacity: 1; transform: scaleX(1); }
+      80% { opacity: 1; transform: scaleX(1.06); }
+      100% { opacity: 0; }
+    }
+    @keyframes a9-sub {
+      0%, 14% { opacity: 0; }
+      28% { opacity: 0.96; }
+      80% { opacity: 0.96; }
+      100% { opacity: 0; }
+    }
+
+    /* =========================================================
+       ANIMATION 10: SNAP FOCUS LUNGE (1.9s)
+       ========================================================= */
+    .anim-10 .b6-smoke-band { animation: a10-smoke 1.9s ease-out forwards; }
+    .anim-10 .b6-title { animation: a10-title 1.9s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    .anim-10 .b6-divider { animation: a10-line 1.9s ease-out forwards; }
+    .anim-10 .b6-subtitle { animation: a10-sub 1.9s ease-out forwards; }
+
+    @keyframes a10-smoke {
+      0% { opacity: 0; transform: scaleX(1.3); }
+      10% { opacity: 0.97; transform: scaleX(1); }
+      80% { opacity: 0.94; }
+      100% { opacity: 0; }
+    }
+    @keyframes a10-title {
+      0% { opacity: 0; transform: scaleX(1.55) scaleY(0.82); filter: blur(10px) brightness(1.8); }
+      11% { opacity: 1; transform: scaleX(0.98) scaleY(1.02); filter: blur(0px) brightness(1.35) drop-shadow(0 0 26px rgba(239,35,60,0.85)); }
+      18% { transform: scaleX(1) scaleY(1); filter: blur(0px) brightness(1) drop-shadow(0 2px 0 rgba(35,3,5,0.95)) drop-shadow(0 5px 12px rgba(0,0,0,0.95)) drop-shadow(0 0 18px rgba(220,38,38,0.45)); }
+      80% { opacity: 1; transform: scale(1); filter: blur(0px); }
+      100% { opacity: 0; transform: translateY(-6px) scale(1.03); filter: blur(5px); }
+    }
+    @keyframes a10-line {
+      0%, 8% { opacity: 0; transform: scaleX(1.5); filter: brightness(2.2); }
+      15% { opacity: 1; transform: scaleX(1); filter: brightness(1.2); }
+      80% { opacity: 1; }
+      100% { opacity: 0; transform: scaleX(0.2); }
+    }
+    @keyframes a10-sub {
+      0%, 12% { opacity: 0; transform: translateY(4px); }
+      22% { opacity: 0.96; transform: translateY(0); }
+      80% { opacity: 0.96; }
+      100% { opacity: 0; }
+    }
+
+    /* Card active / favorite styling */
+    .anim-card {
+      transition: border-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+    }
+    .anim-card:hover {
+      border-color: rgba(220, 38, 38, 0.55);
+    }
+    .anim-card.is-active {
+      border-color: rgba(239, 35, 60, 0.85);
+      box-shadow: 0 0 0 1px rgba(239, 35, 60, 0.35), 0 8px 24px rgba(127, 29, 29, 0.25);
+    }
+    .anim-card.is-favorite {
+      border-color: rgba(245, 158, 11, 0.85);
+      box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.35), 0 8px 24px rgba(180, 83, 9, 0.22);
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-red-900 selection:text-white">
+  <div class="max-w-6xl mx-auto px-3 sm:px-5 py-5 sm:py-7">
+    <!-- Header -->
+    <header class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-5">
+      <div>
+        <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-red-950/60 border border-red-900/60 text-xs font-medium text-red-300 mb-2">
+          <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
+          EnemiesMind v0.1.0 • Banner #6 Fidelity Preview
+        </div>
+        <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-zinc-100">
+          10 Variasi Animasi <span class="text-red-500" style="font-family: 'Cinzel', serif;">AMBUSH!</span> — Desain Banner #6
+        </h1>
+        <p class="text-xs sm:text-sm text-zinc-400 mt-1">
+          Visual 100% sama persis dengan Banner #6 (tanpa kotak, asap hitam, crimson <span class="text-red-400 font-semibold">AMBUSH!</span>, garis tipis merah &amp; bara halus). Klik kartu mana saja untuk menguji di panggung utama.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <button id="btnReplayAll" class="px-3.5 py-2 rounded-lg bg-zinc-800 hover:bg-zinc-700 border border-zinc-700 text-xs sm:text-sm font-medium text-zinc-100 transition cursor-pointer">
+          Replay Semua (10 Kartu)
+        </button>
+      </div>
+    </header>
+
+    <!-- Top Cinematic Stage (16:9 Game Viewport Preview) -->
+    <section class="rounded-2xl bg-zinc-950 border border-zinc-800/90 overflow-hidden shadow-2xl mb-6">
+      <!-- Stage Controls Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-2 px-3 sm:px-4 py-2.5 bg-zinc-900/90 border-b border-zinc-800/80">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <span id="stageBadge" class="px-2 py-0.5 rounded-md bg-red-950 border border-red-800/70 text-red-300 text-xs font-bold">#1</span>
+          <span id="stageTitle" class="text-xs sm:text-sm font-semibold text-zinc-100 truncate">Dark Souls Dread</span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+          <button id="btnReplayMain" class="px-3 py-1.5 rounded-lg bg-red-800 hover:bg-red-700 text-white text-xs font-semibold transition cursor-pointer">
+            Replay
+          </button>
+          <button id="btnLoopMain" class="px-3 py-1.5 rounded-lg bg-zinc-800 hover:bg-zinc-700 border border-zinc-700 text-zinc-200 text-xs font-medium transition cursor-pointer">
+            Loop: OFF
+          </button>
+          <button id="btnAutoPlay" class="px-3 py-1.5 rounded-lg bg-zinc-800 hover:bg-zinc-700 border border-zinc-700 text-zinc-200 text-xs font-medium transition cursor-pointer">
+            Auto-Play 1→10
+          </button>
+          <button id="btnBgToggle" class="px-3 py-1.5 rounded-lg bg-zinc-800 hover:bg-zinc-700 border border-zinc-700 text-zinc-200 text-xs font-medium transition cursor-pointer">
+            Latar: Arena Gelap
+          </button>
+          <button id="btnSfxToggle" class="px-3 py-1.5 rounded-lg bg-zinc-800 hover:bg-zinc-700 border border-zinc-700 text-zinc-200 text-xs font-medium transition cursor-pointer">
+            SFX: ON
+          </button>
+        </div>
+      </div>
+
+      <!-- 16:9 Cinematic Viewport -->
+      <div id="mainStage" class="stage-main bg-arena-dark relative w-full aspect-video max-h-[500px] overflow-hidden">
+        <!-- Subtle mock top HUD bar to simulate STS2 combat viewport -->
+        <div class="absolute top-3 left-4 right-4 flex items-center justify-between text-[11px] text-zinc-500/70 pointer-events-none z-10">
+          <div class="flex items-center gap-3">
+            <span class="px-2 py-0.5 rounded bg-black/40 border border-zinc-800/60">HP 58/80</span>
+            <span class="px-2 py-0.5 rounded bg-black/40 border border-zinc-800/60">Act 2 • Floor 21</span>
+          </div>
+          <span class="px-2 py-0.5 rounded bg-black/40 border border-zinc-800/60 text-red-400/70">CPU Native • 0.11 ms</span>
+        </div>
+
+        <!-- Banner #6 Live Mount -->
+        <div id="mainBannerMount" class="banner6-root"></div>
+
+        <!-- Bottom note -->
+        <div id="stageNote" class="absolute bottom-3 left-4 right-4 text-center text-[11px] sm:text-xs text-zinc-400/85 pointer-events-none z-10">
+          Asap hitam melebar halus, teks crimson meregang perlahan ala Dark Souls, garis merah menyala dari tengah (~2.1s).
+        </div>
+      </div>
+    </section>
+
+    <!-- 2-Column Grid of All 10 Animation Cards -->
+    <section>
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="text-sm sm:text-base font-semibold text-zinc-200">Pilih Animasi (#1 — #10)</h2>
+        <span id="favStatus" class="text-xs text-amber-400/90 hidden">Favorit dipilih: <strong id="favName"></strong></span>
+      </div>
+      <div id="cardsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+  </div>
+
+  <script>
+    /**
+     * 10 Distinct Animation Definitions — ALL strictly using Banner #6 visual design
+     */
+    const ANIMATIONS = [
+      {
+        id: 1,
+        name: "Dark Souls Dread",
+        durationMs: 2100,
+        note: "Asap hitam melebar halus, 'AMBUSH!' merah darah meregang perlahan, garis crimson menyala dari tengah (~2.1s, sangat ringan di Godot C#)."
+      },
+      {
+        id: 2,
+        name: "Heavy Slam & Shake",
+        durationMs: 1900,
+        note: "Teks menghantam keras scale(1.75→1.0) dalam 0.13s + micro-shake tajam & kilat bara di garis merah (~1.9s, rasa kaget maksimal)."
+      },
+      {
+        id: 3,
+        name: "Razor Crimson Slash",
+        durationMs: 1950,
+        note: "Garis merah menyayat horizontal lebih dulu, lalu 'AMBUSH!' tersibak vertikal dari bekas sayatan (~1.95s, tajam & elegan)."
+      },
+      {
+        id: 4,
+        name: "Phantom Converge",
+        durationMs: 2000,
+        note: "Dua bayangan crimson melesat dari kiri-kanan lalu menyatu keras di tengah dengan lonjakan cahaya merah (~2.0s, nuansa penyergapan)."
+      },
+      {
+        id: 5,
+        name: "Crimson Heartbeat",
+        durationMs: 2050,
+        note: "Denyut jantung ganda (lub-dub) pada teks & garis merah di atas kabut hitam sebelum lenyap (~2.05s, mencekam & tegang)."
+      },
+      {
+        id: 6,
+        name: "Shadow Veil Parting",
+        durationMs: 2100,
+        note: "Kabut gelap mengembang dari tengah sementara 'AMBUSH!' membara dari merah pekat ke crimson menyala (~2.1s, atmosferik)."
+      },
+      {
+        id: 7,
+        name: "Center-Out Ignition",
+        durationMs: 2000,
+        note: "Garis tipis menyala dari titik tengah lalu huruf 'BU' menyebar keluar ke 'A' dan '!' seperti besi membara (~2.0s, bersih & presisi)."
+      },
+      {
+        id: 8,
+        name: "Staggered Tactical Stamp",
+        durationMs: 2000,
+        note: "Huruf A-M-B-U-S-H-! mengentak satu per satu (stagger 32ms) diakhiri '!' yang memicu getaran kecil (~2.0s, taktis & tegas)."
+      },
+      {
+        id: 9,
+        name: "Peripheral Ambush Vignette",
+        durationMs: 2100,
+        note: "Vignette merah gelap berdenyut di tepi layar sementara asap masuk & 'AMBUSH!' merayap maju perlahan (~2.1s, rasa terkepung)."
+      },
+      {
+        id: 10,
+        name: "Snap Focus Lunge",
+        durationMs: 1900,
+        note: "Menerjang keluar dari gelap dengan motion-blur horizontal lalu mengunci tajam seketika (~1.9s, agresif & modern)."
+      }
+    ];
+
+    /* =========================================================
+       LIGHTWEIGHT WEB AUDIO DARK IMPACT SFX (NO EXTERNAL URLs)
+       ========================================================= */
+    let audioCtx = null;
+    let sfxEnabled = true;
+
+    function playDarkImpactSfx(animId) {
+      if (!sfxEnabled) return;
+      try {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return;
+        if (!audioCtx) audioCtx = new AudioContextClass();
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume().catch(() => {});
+        }
+
+        const now = audioCtx.currentTime;
+        // Deep sub-bass thud
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = (animId === 2 || animId === 10) ? 'triangle' : 'sine';
+
+        const startFreq = (animId === 2 || animId === 8) ? 125 : (animId === 3 ? 160 : 95);
+        osc.frequency.setValueAtTime(startFreq, now);
+        osc.frequency.exponentialRampToValueAtTime(32, now + 0.42);
+
+        gain.gain.setValueAtTime(0.001, now);
+        gain.gain.linearRampToValueAtTime(0.24, now + 0.025);
+        gain.gain.exponentialRampToValueAtTime(0.0008, now + 0.55);
+
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(now);
+        osc.stop(now + 0.58);
+
+        // Optional double pulse for #5 Heartbeat
+        if (animId === 5) {
+          const osc2 = audioCtx.createOscillator();
+          const gain2 = audioCtx.createGain();
+          osc2.type = 'sine';
+          osc2.frequency.setValueAtTime(88, now + 0.36);
+          osc2.frequency.exponentialRampToValueAtTime(34, now + 0.65);
+          gain2.gain.setValueAtTime(0.001, now + 0.36);
+          gain2.gain.linearRampToValueAtTime(0.18, now + 0.39);
+          gain2.gain.exponentialRampToValueAtTime(0.0008, now + 0.72);
+          osc2.connect(gain2);
+          gain2.connect(audioCtx.destination);
+          osc2.start(now + 0.36);
+          osc2.stop(now + 0.75);
+        }
+      } catch (e) {
+        // Ignore audio errors cleanly
+      }
+    }
+
+    /* =========================================================
+       LIGHTWEIGHT HTML5 CANVAS EMBER PARTICLES
+       ========================================================= */
+    class EmberSystem {
+      constructor(canvas, isMini = false) {
+        this.canvas = canvas;
+        this.ctx = canvas.getContext('2d');
+        this.isMini = isMini;
+        this.particles = [];
+        this.rafId = null;
+        this.startTime = 0;
+        this.durationMs = 2000;
+      }
+
+      resize() {
+        const rect = this.canvas.getBoundingClientRect();
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        this.canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+        this.canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+        this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        this.w = rect.width;
+        this.h = rect.height;
+      }
+
+      burst(animId, durationMs) {
+        this.stop();
+        this.resize();
+        this.durationMs = durationMs;
+        this.startTime = performance.now();
+        this.particles = [];
+
+        const count = this.isMini ? 16 : 34;
+        for (let i = 0; i < count; i++) {
+          const isBurst = (animId === 2 || animId === 3 || animId === 7);
+          const spreadX = this.w * (isBurst ? 0.42 : 0.56);
+          const x = this.w * 0.5 + (Math.random() - 0.5) * spreadX;
+          const y = this.h * 0.54 + (Math.random() - 0.5) * (this.h * 0.14);
+          const vx = (Math.random() - 0.5) * (isBurst ? (this.isMini ? 0.9 : 1.8) : 0.45);
+          const vy = -(0.25 + Math.random() * (this.isMini ? 0.55 : 1.05));
+          const size = (this.isMini ? 0.9 : 1.3) + Math.random() * (this.isMini ? 1.2 : 1.9);
+          const isOrange = Math.random() > 0.55;
+          this.particles.push({
+            x, y, vx, vy, size,
+            delay: Math.random() * 260,
+            alpha: 0.45 + Math.random() * 0.5,
+            color: isOrange ? '251, 146, 60' : '239, 35, 60'
+          });
+        }
+
+        const tick = (now) => {
+          const elapsed = now - this.startTime;
+          const progress = Math.min(1, elapsed / this.durationMs);
+          this.ctx.clearRect(0, 0, this.w, this.h);
+
+          // Fade out embers smoothly during the last 25% of animation
+          const globalFade = progress > 0.75 ? Math.max(0, 1 - (progress - 0.75) / 0.25) : 1;
+
+          for (const p of this.particles) {
+            if (elapsed < p.delay) continue;
+            p.x += p.vx;
+            p.y += p.vy;
+            p.vx *= 0.99;
+
+            const lifeFade = Math.min(1, (elapsed - p.delay) / 180) * globalFade;
+            const a = p.alpha * lifeFade;
+            if (a <= 0.01) continue;
+
+            this.ctx.beginPath();
+            this.ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+            this.ctx.fillStyle = `rgba(${p.color}, ${a.toFixed(3)})`;
+            this.ctx.shadowBlur = this.isMini ? 4 : 8;
+            this.ctx.shadowColor = `rgba(${p.color}, 0.85)`;
+            this.ctx.fill();
+          }
+
+          if (progress < 1) {
+            this.rafId = requestAnimationFrame(tick);
+          } else {
+            this.ctx.clearRect(0, 0, this.w, this.h);
+            this.rafId = null;
+          }
+        };
+
+        this.rafId = requestAnimationFrame(tick);
+      }
+
+      stop() {
+        if (this.rafId) {
+          cancelAnimationFrame(this.rafId);
+          this.rafId = null;
+        }
+        if (this.ctx && this.w && this.h) {
+          this.ctx.clearRect(0, 0, this.w, this.h);
+        }
+      }
+    }
+
+    /* =========================================================
+       BUILD EXACT BANNER #6 MARKUP
+       ========================================================= */
+    function buildBanner6Markup(animId) {
+      const letters = 'AMBUSH!'.split('');
+      const titleHtml = animId === 8
+        ? letters.map((ch, idx) =>
+            `<span class="b6-char" style="animation-delay:${idx * 32}ms">${ch}</span>`
+          ).join('')
+        : 'AMBUSH!';
+
+      const ghostsHtml = animId === 4
+        ? `<div class="b6-ghost b6-ghost-left" aria-hidden="true">AMBUSH!</div>
+           <div class="b6-ghost b6-ghost-right" aria-hidden="true">AMBUSH!</div>`
+        : '';
+
+      return `
+        <div class="b6-edge-vignette"></div>
+        <div class="b6-smoke-band"></div>
+        <div class="b6-smoke-wisp"></div>
+        <canvas class="b6-embers"></canvas>
+        <div class="b6-content">
+          <div class="b6-title-wrap">
+            ${ghostsHtml}
+            <div class="b6-title">${titleHtml}</div>
+          </div>
+          <div class="b6-divider"></div>
+          <div class="b6-subtitle">FairIntel 14C / 5R • 1/3</div>
+        </div>
+      `;
+    }
+
+    /* =========================================================
+       STATE & STAGE CONTROLLER
+       ========================================================= */
+    let currentAnimId = 1;
+    let favoriteId = null;
+    let loopMain = false;
+    let autoPlayActive = false;
+    let isDarkArena = true;
+    let mainLoopTimer = null;
+    let autoPlayTimer = null;
+    let mainEmberSystem = null;
+    const cardEmbers = new Map();
+
+    const mainStageEl = document.getElementById('mainStage');
+    const mainBannerMount = document.getElementById('mainBannerMount');
+    const stageBadge = document.getElementById('stageBadge');
+    const stageTitle = document.getElementById('stageTitle');
+    const stageNote = document.getElementById('stageNote');
+    const cardsGrid = document.getElementById('cardsGrid');
+    const btnReplayMain = document.getElementById('btnReplayMain');
+    const btnLoopMain = document.getElementById('btnLoopMain');
+    const btnAutoPlay = document.getElementById('btnAutoPlay');
+    const btnBgToggle = document.getElementById('btnBgToggle');
+    const btnSfxToggle = document.getElementById('btnSfxToggle');
+    const btnReplayAll = document.getElementById('btnReplayAll');
+    const favStatus = document.getElementById('favStatus');
+    const favName = document.getElementById('favName');
+
+    function clearTimers() {
+      if (mainLoopTimer) { clearTimeout(mainLoopTimer); mainLoopTimer = null; }
+      if (autoPlayTimer) { clearTimeout(autoPlayTimer); autoPlayTimer = null; }
+    }
+
+    function playOnMainStage(animId, withSfx = true) {
+      const anim = ANIMATIONS.find(a => a.id === animId) || ANIMATIONS[0];
+      currentAnimId = anim.id;
+
+      stageBadge.textContent = `#${anim.id}`;
+      stageTitle.textContent = anim.name;
+      stageNote.textContent = anim.note;
+
+      // Update active card highlight
+      document.querySelectorAll('.anim-card').forEach(card => {
+        card.classList.toggle('is-active', Number(card.dataset.id) === anim.id);
+      });
+
+      // Reset & mount Banner #6
+      if (mainEmberSystem) mainEmberSystem.stop();
+      mainBannerMount.className = 'banner6-root';
+      mainBannerMount.innerHTML = buildBanner6Markup(anim.id);
+
+      // Force reflow so CSS animation restarts cleanly at frame 0
+      void mainBannerMount.offsetWidth;
+      mainBannerMount.classList.add(`anim-${anim.id}`);
+
+      const canvas = mainBannerMount.querySelector('.b6-embers');
+      mainEmberSystem = new EmberSystem(canvas, false);
+      mainEmberSystem.burst(anim.id, anim.durationMs);
+
+      if (withSfx) playDarkImpactSfx(anim.id);
+
+      // Handle Loop or Auto-Play 1->10
+      clearTimers();
+      if (autoPlayActive) {
+        autoPlayTimer = setTimeout(() => {
+          const nextId = anim.id >= 10 ? 1 : anim.id + 1;
+          playOnMainStage(nextId, true);
+          playOnCard(nextId);
+        }, anim.durationMs + 320);
+      } else if (loopMain) {
+        mainLoopTimer = setTimeout(() => {
+          playOnMainStage(anim.id, false);
+        }, anim.durationMs + 350);
+      }
+    }
+
+    function playOnCard(animId) {
+      const anim = ANIMATIONS.find(a => a.id === animId);
+      const mount = document.getElementById(`card-mount-${animId}`);
+      if (!anim || !mount) return;
+
+      const prevEmber = cardEmbers.get(animId);
+      if (prevEmber) prevEmber.stop();
+
+      mount.className = 'banner6-root';
+      mount.innerHTML = buildBanner6Markup(anim.id);
+      void mount.offsetWidth;
+      mount.classList.add(`anim-${anim.id}`);
+
+      const canvas = mount.querySelector('.b6-embers');
+      const ember = new EmberSystem(canvas, true);
+      cardEmbers.set(animId, ember);
+      ember.burst(anim.id, anim.durationMs);
+    }
+
+    function setFavorite(animId) {
+      favoriteId = (favoriteId === animId) ? null : animId;
+      document.querySelectorAll('.anim-card').forEach(card => {
+        const id = Number(card.dataset.id);
+        const isFav = id === favoriteId;
+        card.classList.toggle('is-favorite', isFav);
+        const favBtn = card.querySelector('.btn-fav');
+        if (favBtn) {
+          favBtn.textContent = isFav ? '★ Favorit' : 'Pilih Favorit';
+          favBtn.className = isFav
+            ? 'btn-fav px-2.5 py-1 rounded-md bg-amber-600/90 hover:bg-amber-500 text-zinc-950 text-xs font-bold transition cursor-pointer'
+            : 'btn-fav px-2.5 py-1 rounded-md bg-zinc-800 hover:bg-zinc-700 border border-zinc-700 text-zinc-300 text-xs font-medium transition cursor-pointer';
+        }
+      });
+
+      if (favoriteId) {
+        const anim = ANIMATIONS.find(a => a.id === favoriteId);
+        favName.textContent = `#${anim.id} — ${anim.name}`;
+        favStatus.classList.remove('hidden');
+      } else {
+        favStatus.classList.add('hidden');
+      }
+    }
+
+    /* =========================================================
+       RENDER 10 ANIMATION CARDS
+       ========================================================= */
+    function renderCards() {
+      cardsGrid.innerHTML = ANIMATIONS.map(anim => `
+        <article data-id="${anim.id}" class="anim-card rounded-xl bg-zinc-950 border border-zinc-800/90 overflow-hidden flex flex-col cursor-pointer">
+          <div class="flex items-center justify-between gap-2 px-3.5 py-2.5 bg-zinc-900/80 border-b border-zinc-800/70">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="px-2 py-0.5 rounded bg-red-950/90 border border-red-900/70 text-red-300 text-xs font-bold">#${anim.id}</span>
+              <h3 class="text-xs sm:text-sm font-semibold text-zinc-100 truncate">${anim.name}</h3>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" class="btn-card-replay px-2.5 py-1 rounded-md bg-zinc-800 hover:bg-red-800 border border-zinc-700 hover:border-red-700 text-zinc-200 text-xs font-medium transition cursor-pointer">
+                Replay
+              </button>
+              <button type="button" class="btn-fav px-2.5 py-1 rounded-md bg-zinc-800 hover:bg-zinc-700 border border-zinc-700 text-zinc-300 text-xs font-medium transition cursor-pointer">
+                Pilih Favorit
+              </button>
+            </div>
+          </div>
+
+          <div class="stage-mini bg-arena-dark relative w-full h-36 sm:h-40 overflow-hidden">
+            <div id="card-mount-${anim.id}" class="banner6-root"></div>
+          </div>
+
+          <div class="px-3.5 py-2.5 bg-zinc-950 border-t border-zinc-900 text-[11px] sm:text-xs text-zinc-400 leading-relaxed">
+            ${anim.note}
+          </div>
+        </article>
+      `).join('');
+
+      // Attach card events
+      cardsGrid.querySelectorAll('.anim-card').forEach(card => {
+        const id = Number(card.dataset.id);
+
+        card.addEventListener('click', (e) => {
+          if (e.target.closest('.btn-fav')) return;
+          if (autoPlayActive) {
+            autoPlayActive = false;
+            btnAutoPlay.textContent = 'Auto-Play 1→10';
+            btnAutoPlay.classList.remove('bg-red-900', 'border-red-700', 'text-white');
+          }
+          playOnMainStage(id, true);
+          playOnCard(id);
+          if (window.innerWidth < 768) {
+            mainStageEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        });
+
+        card.querySelector('.btn-card-replay').addEventListener('click', (e) => {
+          e.stopPropagation();
+          playOnCard(id);
+          playOnMainStage(id, true);
+        });
+
+        card.querySelector('.btn-fav').addEventListener('click', (e) => {
+          e.stopPropagation();
+          setFavorite(id);
+        });
+      });
+    }
+
+    /* =========================================================
+       WIRE TOP CONTROLS
+       ========================================================= */
+    btnReplayMain.addEventListener('click', () => {
+      playOnMainStage(currentAnimId, true);
+      playOnCard(currentAnimId);
+    });
+
+    btnLoopMain.addEventListener('click', () => {
+      loopMain = !loopMain;
+      btnLoopMain.textContent = loopMain ? 'Loop: ON' : 'Loop: OFF';
+      btnLoopMain.classList.toggle('bg-red-900', loopMain);
+      btnLoopMain.classList.toggle('border-red-700', loopMain);
+      if (loopMain) {
+        autoPlayActive = false;
+        btnAutoPlay.textContent = 'Auto-Play 1→10';
+        btnAutoPlay.classList.remove('bg-red-900', 'border-red-700', 'text-white');
+        playOnMainStage(currentAnimId, false);
+      } else {
+        clearTimers();
+      }
+    });
+
+    btnAutoPlay.addEventListener('click', () => {
+      autoPlayActive = !autoPlayActive;
+      btnAutoPlay.textContent = autoPlayActive ? 'Stop Auto-Play' : 'Auto-Play 1→10';
+      btnAutoPlay.classList.toggle('bg-red-900', autoPlayActive);
+      btnAutoPlay.classList.toggle('border-red-700', autoPlayActive);
+      if (autoPlayActive) {
+        loopMain = false;
+        btnLoopMain.textContent = 'Loop: OFF';
+        btnLoopMain.classList.remove('bg-red-900', 'border-red-700');
+        playOnMainStage(currentAnimId, true);
+        playOnCard(currentAnimId);
+      } else {
+        clearTimers();
+      }
+    });
+
+    btnBgToggle.addEventListener('click', () => {
+      isDarkArena = !isDarkArena;
+      btnBgToggle.textContent = isDarkArena ? 'Latar: Arena Gelap' : 'Latar: Hitam Polos';
+      const stages = [mainStageEl, ...document.querySelectorAll('.stage-mini')];
+      stages.forEach(el => {
+        el.classList.toggle('bg-arena-dark', isDarkArena);
+        el.classList.toggle('bg-pure-black', !isDarkArena);
+      });
+    });
+
+    btnSfxToggle.addEventListener('click', () => {
+      sfxEnabled = !sfxEnabled;
+      btnSfxToggle.textContent = sfxEnabled ? 'SFX: ON' : 'SFX: OFF';
+    });
+
+    btnReplayAll.addEventListener('click', () => {
+      ANIMATIONS.forEach((anim, idx) => {
+        setTimeout(() => playOnCard(anim.id), idx * 45);
+      });
+      playOnMainStage(currentAnimId, true);
+    });
+
+    /* =========================================================
+       INIT ON WINDOW LOAD
+       ========================================================= */
+    window.onload = function () {
+      renderCards();
+      // Immediately auto-play #1 on main stage and trigger all mini cards once
+      playOnMainStage(1, false);
+      ANIMATIONS.forEach((anim, idx) => {
+        setTimeout(() => playOnCard(anim.id), 80 + idx * 60);
+      });
+    };
+  </script>
+</body>
+</html>

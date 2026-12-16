@@ -1,0 +1,900 @@
+{
+  "policy_fight": {
+    "actions": [
+      "PlayCard { hand_idx: 0, target: None }",
+      "PlayCard { hand_idx: 2, target: None }",
+      "PlayCard { hand_idx: 0, target: Some(0) }",
+      "EndTurn",
+      "PlayCard { hand_idx: 0, target: None }",
+      "PlayCard { hand_idx: 0, target: Some(0) }",
+      "PlayCard { hand_idx: 0, target: Some(0) }",
+      "EndTurn",
+      "PlayCard { hand_idx: 1, target: Some(0) }",
+      "PlayCard { hand_idx: 0, target: Some(0) }",
+      "EndTurn",
+      "PlayCard { hand_idx: 2, target: Some(0) }",
+      "PlayCard { hand_idx: 2, target: Some(0) }"
+    ],
+    "budget_spent": [
+      0,
+      0,
+      0,
+      10000
+    ],
+    "player_hp": 80
+  },
+  "policy_fight_ironclad_default": {
+    "fight": {
+      "actions": [
+        "PlayCard { hand_idx: 2, target: None }",
+        "PlayCard { hand_idx: 0, target: Some(0) }",
+        "PlayCard { hand_idx: 0, target: Some(0) }",
+        "EndTurn",
+        "PlayCard { hand_idx: 1, target: None }",
+        "PlayCard { hand_idx: 3, target: None }",
+        "PlayCard { hand_idx: 0, target: Some(1) }",
+        "EndTurn",
+        "PlayCard { hand_idx: 3, target: None }",
+        "PlayCard { hand_idx: 2, target: Some(1) }",
+        "EndTurn",
+        "PlayCard { hand_idx: 3, target: Some(1) }",
+        "PlayCard { hand_idx: 3, target: Some(1) }",
+        "PlayCard { hand_idx: 2, target: None }",
+        "EndTurn",
+        "PlayCard { hand_idx: 1, target: Some(2) }",
+        "PlayCard { hand_idx: 1, target: Some(2) }",
+        "PlayCard { hand_idx: 2, target: None }",
+        "EndTurn",
+        "PlayCard { hand_idx: 4, target: Some(2) }"
+      ],
+      "budget_spent": [
+        0,
+        0,
+        0,
+        15000
+      ],
+      "player_hp": 80
+    },
+    "searches": [
+      [
+        172,
+        172,
+        172,
+        166,
+        169,
+        149
+      ],
+      [
+        205,
+        204,
+        203,
+        194,
+        194
+      ],
+      [
+        207,
+        200,
+        203,
+        191,
+        199
+      ],
+      [
+        0
+      ],
+      [
+        168,
+        169,
+        168,
+        165,
+        176,
+        154
+      ],
+      [
+        167,
+        168,
+        167,
+        167,
+        172,
+        159
+      ],
+      [
+        336,
+        335,
+        329
+      ],
+      [
+        0
+      ],
+      [
+        156,
+        144,
+        141,
+        144,
+        140,
+        143,
+        132
+      ],
+      [
+        170,
+        167,
+        169,
+        166,
+        166,
+        162
+      ],
+      [
+        0
+      ],
+      [
+        208,
+        200,
+        198,
+        207,
+        187
+      ],
+      [
+        208,
+        197,
+        197,
+        204,
+        194
+      ],
+      [
+        333,
+        334,
+        333
+      ],
+      [
+        0
+      ],
+      [
+        250,
+        250,
+        250,
+        250
+      ],
+      [
+        250,
+        250,
+        250,
+        250
+      ],
+      [
+        333,
+        334,
+        333
+      ],
+      [
+        0
+      ],
+      [
+        200,
+        201,
+        200,
+        200,
+        199
+      ]
+    ]
+  },
+  "policy_fight_seed24_pre_layer": {
+    "fight": {
+      "actions": [
+        "PlayCard { hand_idx: 2, target: None }",
+        "PlayCard { hand_idx: 0, target: Some(0) }",
+        "PlayCard { hand_idx: 0, target: Some(0) }",
+        "EndTurn",
+        "PlayCard { hand_idx: 1, target: None }",
+        "PlayCard { hand_idx: 3, target: None }",
+        "PlayCard { hand_idx: 0, target: Some(2) }",
+        "EndTurn",
+        "PlayCard { hand_idx: 3, target: None }",
+        "PlayCard { hand_idx: 2, target: Some(1) }",
+        "EndTurn",
+        "PlayCard { hand_idx: 3, target: Some(1) }",
+        "PlayCard { hand_idx: 2, target: None }",
+        "PlayCard { hand_idx: 2, target: Some(1) }",
+        "EndTurn",
+        "PlayCard { hand_idx: 1, target: Some(1) }",
+        "PlayCard { hand_idx: 1, target: Some(2) }",
+        "PlayCard { hand_idx: 1, target: None }",
+        "EndTurn",
+        "PlayCard { hand_idx: 4, target: None }",
+        "PlayCard { hand_idx: 0, target: None }",
+        "PlayCard { hand_idx: 1, target: None }",
+        "EndTurn",
+        "PlayCard { hand_idx: 3, target: Some(2) }"
+      ],
+      "budget_spent": [
+        0,
+        0,
+        0,
+        18000
+      ],
+      "player_hp": 80
+    },
+    "searches": [
+      [
+        172,
+        172,
+        172,
+        166,
+        169,
+        149
+      ],
+      [
+        205,
+        204,
+        203,
+        194,
+        194
+      ],
+      [
+        207,
+        200,
+        203,
+        191,
+        199
+      ],
+      [
+        0
+      ],
+      [
+        169,
+        169,
+        168,
+        165,
+        176,
+        153
+      ],
+      [
+        165,
+        165,
+        168,
+        168,
+        174,
+        160
+      ],
+      [
+        337,
+        338,
+        325
+      ],
+      [
+        0
+      ],
+      [
+        157,
+        140,
+        141,
+        143,
+        145,
+        141,
+        133
+      ],
+      [
+        168,
+        166,
+        166,
+        168,
+        168,
+        164
+      ],
+      [
+        0
+      ],
+      [
+        210,
+        203,
+        197,
+        206,
+        184
+      ],
+      [
+        204,
+        198,
+        197,
+        208,
+        193
+      ],
+      [
+        259,
+        252,
+        245,
+        244
+      ],
+      [
+        0
+      ],
+      [
+        273,
+        242,
+        257,
+        228
+      ],
+      [
+        334,
+        333,
+        333
+      ],
+      [
+        500,
+        500
+      ],
+      [
+        0
+      ],
+      [
+        250,
+        250,
+        250,
+        250
+      ],
+      [
+        333,
+        334,
+        333
+      ],
+      [
+        333,
+        334,
+        333
+      ],
+      [
+        0
+      ],
+      [
+        250,
+        250,
+        250,
+        250
+      ]
+    ]
+  },
+  "searches": [
+    {
+      "chosen": "PlayCard { hand_index: 0, target: Some(0) }",
+      "depth_cap_hits": 0,
+      "rollouts_skipped": 0,
+      "rollouts_total": 300,
+      "root": [
+        [
+          "PlayCard { hand_index: 0, target: Some(0) }",
+          79,
+          79,
+          0,
+          0,
+          1120322763,
+          1123688225,
+          1169324032,
+          79
+        ],
+        [
+          "PlayCard { hand_index: 2, target: Some(0) }",
+          80,
+          80,
+          0,
+          0,
+          1120503855,
+          1123935725,
+          1169543168,
+          80
+        ],
+        [
+          "PlayCard { hand_index: 1, target: None }",
+          76,
+          76,
+          0,
+          0,
+          1119776752,
+          1122935983,
+          1168656384,
+          76
+        ],
+        [
+          "EndTurn",
+          65,
+          65,
+          0,
+          0,
+          1117824862,
+          1120310344,
+          1166424064,
+          65
+        ]
+      ]
+    },
+    {
+      "chosen": "PlayCard { hand_index: 2, target: Some(0) }",
+      "depth_cap_hits": 0,
+      "rollouts_skipped": 175,
+      "rollouts_total": 125,
+      "root": [
+        [
+          "PlayCard { hand_index: 0, target: Some(0) }",
+          78,
+          76,
+          2,
+          0,
+          1117345674,
+          1118454685,
+          1146552320,
+          78
+        ],
+        [
+          "PlayCard { hand_index: 2, target: Some(0) }",
+          101,
+          100,
+          1,
+          0,
+          1120790342,
+          1121707693,
+          1150402560,
+          101
+        ],
+        [
+          "PlayCard { hand_index: 1, target: None }",
+          70,
+          68,
+          2,
+          0,
+          1116295915,
+          1117445641,
+          1146830848,
+          70
+        ],
+        [
+          "EndTurn",
+          51,
+          49,
+          2,
+          0,
+          1111505253,
+          1113358511,
+          1138065408,
+          51
+        ]
+      ]
+    },
+    {
+      "chosen": "PlayCard { hand_index: 0, target: Some(0) }",
+      "depth_cap_hits": 0,
+      "rollouts_skipped": 0,
+      "rollouts_total": 300,
+      "root": [
+        [
+          "PlayCard { hand_index: 3, target: Some(0) }",
+          103,
+          103,
+          0,
+          0,
+          1124061390,
+          1126099437,
+          1171922944,
+          103
+        ],
+        [
+          "PlayCard { hand_index: 0, target: Some(0) }",
+          104,
+          104,
+          0,
+          0,
+          1124160144,
+          1126227221,
+          1172160512,
+          104
+        ],
+        [
+          "EndTurn",
+          93,
+          93,
+          0,
+          0,
+          1122321902,
+          1124951268,
+          1170046976,
+          93
+        ]
+      ]
+    },
+    {
+      "chosen": "PlayCard { hand_index: 3, target: Some(0) }",
+      "depth_cap_hits": 0,
+      "rollouts_skipped": 0,
+      "rollouts_total": 300,
+      "root": [
+        [
+          "PlayCard { hand_index: 3, target: Some(0) }",
+          81,
+          81,
+          0,
+          0,
+          1120583547,
+          1123932283,
+          1169319936,
+          81
+        ],
+        [
+          "PlayCard { hand_index: 0, target: Some(0) }",
+          84,
+          84,
+          0,
+          0,
+          1121119472,
+          1124365600,
+          1169944576,
+          84
+        ],
+        [
+          "PlayCard { hand_index: 4, target: None }",
+          71,
+          71,
+          0,
+          0,
+          1118796222,
+          1121514445,
+          1167235072,
+          71
+        ],
+        [
+          "EndTurn",
+          64,
+          64,
+          0,
+          0,
+          1117563673,
+          1119867928,
+          1165697024,
+          64
+        ]
+      ]
+    },
+    {
+      "chosen": "PlayCard { hand_index: 3, target: Some(0) }",
+      "depth_cap_hits": 0,
+      "rollouts_skipped": 251,
+      "rollouts_total": 49,
+      "root": [
+        [
+          "PlayCard { hand_index: 3, target: Some(0) }",
+          151,
+          150,
+          1,
+          0,
+          1125886557,
+          1126531336,
+          1156628480,
+          151
+        ],
+        [
+          "PlayCard { hand_index: 0, target: Some(0) }",
+          113,
+          111,
+          2,
+          0,
+          1122199474,
+          1123609988,
+          1152638976,
+          113
+        ],
+        [
+          "PlayCard { hand_index: 4, target: None }",
+          27,
+          24,
+          3,
+          0,
+          1101762623,
+          1106561946,
+          1133969408,
+          27
+        ],
+        [
+          "EndTurn",
+          9,
+          7,
+          2,
+          0,
+          1083915496,
+          1093272036,
+          1118437376,
+          9
+        ]
+      ]
+    },
+    {
+      "chosen": "PlayCard { hand_index: 0, target: Some(0) }",
+      "depth_cap_hits": 0,
+      "rollouts_skipped": 0,
+      "rollouts_total": 300,
+      "root": [
+        [
+          "PlayCard { hand_index: 0, target: Some(0) }",
+          107,
+          107,
+          0,
+          0,
+          1124356769,
+          1126413329,
+          1172162560,
+          107
+        ],
+        [
+          "PlayCard { hand_index: 2, target: None }",
+          95,
+          95,
+          0,
+          0,
+          1122560411,
+          1125043661,
+          1169944576,
+          95
+        ],
+        [
+          "EndTurn",
+          98,
+          98,
+          0,
+          0,
+          1123071007,
+          1125374263,
+          1170458624,
+          98
+        ]
+      ]
+    },
+    {
+      "chosen": "PlayCard { hand_index: 1, target: Some(0) }",
+      "depth_cap_hits": 0,
+      "rollouts_skipped": 0,
+      "rollouts_total": 300,
+      "root": [
+        [
+          "PlayCard { hand_index: 1, target: Some(0) }",
+          40,
+          40,
+          0,
+          0,
+          1112259071,
+          1115797134,
+          1161785344,
+          40
+        ],
+        [
+          "PlayCard { hand_index: 1, target: Some(1) }",
+          38,
+          38,
+          0,
+          0,
+          1111493284,
+          1114810955,
+          1160728576,
+          38
+        ],
+        [
+          "PlayCard { hand_index: 1, target: Some(2) }",
+          37,
+          37,
+          0,
+          0,
+          1111140525,
+          1114338135,
+          1160331264,
+          37
+        ],
+        [
+          "PlayCard { hand_index: 4, target: Some(0) }",
+          37,
+          37,
+          0,
+          0,
+          1111137548,
+          1114330299,
+          1160318976,
+          37
+        ],
+        [
+          "PlayCard { hand_index: 4, target: Some(1) }",
+          37,
+          37,
+          0,
+          0,
+          1111127135,
+          1114306112,
+          1160273920,
+          37
+        ],
+        [
+          "PlayCard { hand_index: 4, target: Some(2) }",
+          38,
+          38,
+          0,
+          0,
+          1111487525,
+          1114796329,
+          1160704000,
+          38
+        ],
+        [
+          "PlayCard { hand_index: 0, target: None }",
+          40,
+          40,
+          0,
+          0,
+          1112263250,
+          1115802376,
+          1161805824,
+          40
+        ],
+        [
+          "EndTurn",
+          33,
+          33,
+          0,
+          0,
+          1109657930,
+          1112268644,
+          1158434816,
+          33
+        ]
+      ]
+    },
+    {
+      "chosen": "PlayCard { hand_index: 1, target: Some(0) }",
+      "depth_cap_hits": 0,
+      "rollouts_skipped": 22,
+      "rollouts_total": 278,
+      "root": [
+        [
+          "PlayCard { hand_index: 1, target: Some(0) }",
+          134,
+          119,
+          15,
+          0,
+          1120993842,
+          1125569975,
+          1150500864,
+          134
+        ],
+        [
+          "PlayCard { hand_index: 1, target: Some(1) }",
+          3,
+          1,
+          2,
+          0,
+          3216945503,
+          1082713062,
+          1093664768,
+          3
+        ],
+        [
+          "PlayCard { hand_index: 1, target: Some(2) }",
+          3,
+          1,
+          2,
+          0,
+          3216815490,
+          1082561956,
+          1091567616,
+          3
+        ],
+        [
+          "PlayCard { hand_index: 4, target: Some(0) }",
+          4,
+          2,
+          2,
+          0,
+          3201913816,
+          1084873066,
+          1102577664,
+          4
+        ],
+        [
+          "PlayCard { hand_index: 4, target: Some(1) }",
+          4,
+          2,
+          2,
+          0,
+          3202669948,
+          1084993614,
+          1102577664,
+          4
+        ],
+        [
+          "PlayCard { hand_index: 4, target: Some(2) }",
+          10,
+          6,
+          4,
+          0,
+          1066735628,
+          1095423631,
+          1112539136,
+          10
+        ],
+        [
+          "PlayCard { hand_index: 0, target: None }",
+          141,
+          122,
+          19,
+          0,
+          1120754090,
+          1126262963,
+          1151393792,
+          141
+        ],
+        [
+          "EndTurn",
+          1,
+          0,
+          1,
+          0,
+          3215492201,
+          1071504413,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "chosen": "PlayCard { hand_index: 1, target: None }",
+      "depth_cap_hits": 0,
+      "rollouts_skipped": 0,
+      "rollouts_total": 300,
+      "root": [
+        [
+          "PlayCard { hand_index: 0, target: Some(0) }",
+          63,
+          63,
+          0,
+          0,
+          1117707591,
+          1120425695,
+          1167058944,
+          63
+        ],
+        [
+          "PlayCard { hand_index: 0, target: Some(1) }",
+          59,
+          59,
+          0,
+          0,
+          1116986713,
+          1119441445,
+          1166198784,
+          59
+        ],
+        [
+          "PlayCard { hand_index: 0, target: Some(2) }",
+          61,
+          61,
+          0,
+          0,
+          1117353223,
+          1119948596,
+          1166655488,
+          61
+        ],
+        [
+          "PlayCard { hand_index: 1, target: None }",
+          67,
+          67,
+          0,
+          0,
+          1118428625,
+          1121409829,
+          1167921152,
+          67
+        ],
+        [
+          "EndTurn",
+          50,
+          50,
+          0,
+          0,
+          1115041657,
+          1117229732,
+          1162498048,
+          50
+        ]
+      ]
+    }
+  ]
+}

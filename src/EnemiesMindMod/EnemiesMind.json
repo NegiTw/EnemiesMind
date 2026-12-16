@@ -1,0 +1,12 @@
+{
+  "id": "EnemiesMind",
+  "name": "EnemiesMind",
+  "author": "EnemiesMind",
+  "description": "Tactical RL Enemy AI for Slay the Spire 2 (Raw Neural + Prior-Regularized 1-Ply Lookahead) with Fair Cycle-Bag and strictly 0-cheat FairIntelMemory.",
+  "version": "0.2.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": true,
+  "min_game_version": "0.111.1"
+}

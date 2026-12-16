@@ -1,0 +1,21 @@
+# Build outputs
+bin/
+obj/
+target/
+__pycache__/
+*.py[cod]
+
+# Environments & training artifacts
+.venv/
+runs/
+external/
+decompiled_sts2/
+dist_workshop/
+
+# Compiled binaries & model weights (hosted on GitHub Releases)
+*.dll
+*.pyd
+*.pdb
+*.pt
+*.emw
+*.e2ew

@@ -1,0 +1,907 @@
+{
+ "aeonglass": {
+  "arrow_x": 5.0,
+  "arrow_y": -304.0,
+  "bounds_h": 527.0,
+  "bounds_w": 428.0,
+  "scale": 0.29032356
+ },
+ "architect": {
+  "arrow_x": -32.0,
+  "arrow_y": -226.0,
+  "bounds_h": 629.0,
+  "bounds_w": 467.0,
+  "scale": 0.35
+ },
+ "assassin_ruby_raider": {
+  "arrow_x": 0.0,
+  "arrow_y": -187.0,
+  "bounds_h": 288.0,
+  "bounds_w": 244.0,
+  "scale": 0.244807
+ },
+ "axe_ruby_raider": {
+  "arrow_x": 5.0,
+  "arrow_y": -134.0,
+  "bounds_h": 230.0,
+  "bounds_w": 244.0,
+  "scale": 0.22
+ },
+ "axebot": {
+  "arrow_x": 20.0,
+  "arrow_y": -233.0,
+  "bounds_h": 388.0,
+  "bounds_w": 334.0,
+  "scale": 0.13
+ },
+ "battle_friend_v1": {
+  "arrow_x": -8.0,
+  "arrow_y": -183.0,
+  "bounds_h": 349.0,
+  "bounds_w": 412.0,
+  "scale": 0.25
+ },
+ "battle_friend_v2": {
+  "arrow_x": -8.0,
+  "arrow_y": -183.0,
+  "bounds_h": 349.0,
+  "bounds_w": 412.0,
+  "scale": 0.25
+ },
+ "battle_friend_v3": {
+  "arrow_x": -8.0,
+  "arrow_y": -183.0,
+  "bounds_h": 349.0,
+  "bounds_w": 412.0,
+  "scale": 0.25
+ },
+ "battleworn_dummy": {
+  "bounds_h": null,
+  "scale": 0.25
+ },
+ "bowlbug": {
+  "bounds_h": null,
+  "scale": 0.275
+ },
+ "bowlbug_egg": {
+  "arrow_x": 0.0,
+  "arrow_y": -80.0,
+  "bounds_h": 150.0,
+  "bounds_w": 200.0,
+  "scale": 0.275
+ },
+ "bowlbug_nectar": {
+  "arrow_x": 0.0,
+  "arrow_y": -80.0,
+  "bounds_h": 150.0,
+  "bounds_w": 186.0,
+  "scale": 0.275
+ },
+ "bowlbug_rock": {
+  "arrow_x": 0.0,
+  "arrow_y": -80.0,
+  "bounds_h": 150.0,
+  "bounds_w": 200.0,
+  "scale": 0.275
+ },
+ "bowlbug_silk": {
+  "arrow_x": 0.0,
+  "arrow_y": -80.0,
+  "bounds_h": 150.0,
+  "bounds_w": 200.0,
+  "scale": 0.275
+ },
+ "brute_ruby_raider": {
+  "arrow_x": -6.0,
+  "arrow_y": -209.0,
+  "bounds_h": 351.0,
+  "bounds_w": 228.0,
+  "scale": 0.22
+ },
+ "bygone_effigy": {
+  "arrow_x": 50.0,
+  "arrow_y": -413.0,
+  "bounds_h": 600.0,
+  "bounds_w": 360.0,
+  "scale": 0.32
+ },
+ "byrdonis": {
+  "arrow_x": -13.0,
+  "arrow_y": -253.0,
+  "bounds_h": 461.0,
+  "bounds_w": 640.0,
+  "scale": 0.313509
+ },
+ "byrdpip": {
+  "arrow_x": 3.0,
+  "arrow_y": -82.0,
+  "bounds_h": 153.0,
+  "bounds_w": 164.0,
+  "scale": 0.25
+ },
+ "calcified_cultist": {
+  "arrow_x": 2.0,
+  "arrow_y": -159.0,
+  "bounds_h": 295.0,
+  "bounds_w": 250.0,
+  "scale": 0.25
+ },
+ "ceremonial_beast": {
+  "arrow_x": -1.0,
+  "arrow_y": -211.0,
+  "bounds_h": 560.0,
+  "bounds_w": 544.0,
+  "scale": 0.434394
+ },
+ "chomper": {
+  "arrow_x": 0.0,
+  "arrow_y": -73.0,
+  "bounds_h": 133.0,
+  "bounds_w": 252.0,
+  "scale": 0.255959
+ },
+ "corpse_slug": {
+  "arrow_x": -3.0,
+  "arrow_y": -74.0,
+  "bounds_h": 164.0,
+  "bounds_w": 232.0,
+  "scale": 0.23
+ },
+ "crossbow_ruby_raider": {
+  "arrow_x": 13.0,
+  "arrow_y": -183.0,
+  "bounds_h": 292.0,
+  "bounds_w": 228.0,
+  "scale": 0.21
+ },
+ "crusher": {
+  "arrow_x": 0.0,
+  "arrow_y": -202.0,
+  "bounds_h": 366.0,
+  "bounds_w": 457.0,
+  "scale": 1.5
+ },
+ "cubex_construct": {
+  "arrow_x": 0.0,
+  "arrow_y": -176.0,
+  "bounds_h": 294.0,
+  "bounds_w": 180.0,
+  "scale": 0.33
+ },
+ "cultists": {
+  "bounds_h": null,
+  "scale": 0.25
+ },
+ "damp_cultist": {
+  "arrow_x": 2.0,
+  "arrow_y": -159.0,
+  "bounds_h": 305.0,
+  "bounds_w": 250.0,
+  "scale": 0.25
+ },
+ "decimillipede": {
+  "arrow_x": 0.0,
+  "arrow_y": -71.0,
+  "bounds_h": 193.0,
+  "bounds_w": 151.0,
+  "scale": 0.5
+ },
+ "decimillipede_segment_back": {
+  "arrow_x": 1.0,
+  "arrow_y": -174.0,
+  "bounds_h": 328.0,
+  "bounds_w": 357.0,
+  "scale": -0.45
+ },
+ "decimillipede_segment_front": {
+  "arrow_x": 0.0,
+  "arrow_y": -125.0,
+  "bounds_h": 299.0,
+  "bounds_w": 357.0,
+  "scale": -0.45
+ },
+ "decimillipede_segment_middle": {
+  "arrow_x": 0.0,
+  "arrow_y": -125.0,
+  "bounds_h": 322.0,
+  "bounds_w": 357.0,
+  "scale": -0.45
+ },
+ "defect": {
+  "arrow_x": 4.0,
+  "arrow_y": -179.0,
+  "bounds_h": 260.0,
+  "bounds_w": 250.0,
+  "scale": 0.125
+ },
+ "devoted_sculptor": {
+  "arrow_x": -5.0,
+  "arrow_y": -192.0,
+  "bounds_h": 406.0,
+  "bounds_w": 290.0,
+  "scale": 0.25
+ },
+ "door": {
+  "bounds_h": 484.0,
+  "scale": 0.36940756
+ },
+ "doormaker": {
+  "bounds_h": 579.0,
+  "scale": 0.29032356
+ },
+ "entomancer": {
+  "arrow_x": -3.0,
+  "arrow_y": -197.0,
+  "bounds_h": 333.0,
+  "bounds_w": 431.0,
+  "scale": 0.3
+ },
+ "exoskeleton": {
+  "arrow_x": 0.0,
+  "arrow_y": -98.0,
+  "bounds_h": 168.0,
+  "bounds_w": 172.0,
+  "scale": 0.12
+ },
+ "eye_with_teeth": {
+  "arrow_x": 1.0,
+  "arrow_y": -210.0,
+  "bounds_h": 345.0,
+  "bounds_w": 270.0,
+  "scale": 0.35
+ },
+ "fabricator": {
+  "arrow_x": -3.0,
+  "arrow_y": -198.0,
+  "bounds_h": 331.0,
+  "bounds_w": 450.0,
+  "scale": 0.13
+ },
+ "fake_merchant_monster": {
+  "arrow_x": 0.0,
+  "arrow_y": -190.0,
+  "bounds_h": 350.0,
+  "bounds_w": 230.0,
+  "scale": 0.25
+ },
+ "fallback": {
+  "arrow_x": -1.0,
+  "arrow_y": -135.0,
+  "bounds_h": 246.0,
+  "bounds_w": 277.0,
+  "scale": 1.0
+ },
+ "fat_gremlin": {
+  "arrow_x": 0.0,
+  "arrow_y": -80.0,
+  "bounds_h": 208.0,
+  "bounds_w": 148.0,
+  "scale": 0.33
+ },
+ "flail_knight": {
+  "arrow_x": -28.0,
+  "arrow_y": -225.0,
+  "bounds_h": 372.0,
+  "bounds_w": 404.0,
+  "scale": 0.14
+ },
+ "flyconid": {
+  "arrow_x": 0.0,
+  "arrow_y": -128.0,
+  "bounds_h": 309.0,
+  "bounds_w": 228.0,
+  "scale": 0.4
+ },
+ "flying_mushrooms": {
+  "bounds_h": null,
+  "scale": 0.4
+ },
+ "fogmog": {
+  "arrow_x": 2.0,
+  "arrow_y": -111.0,
+  "bounds_h": 235.0,
+  "bounds_w": 245.0,
+  "scale": 0.35
+ },
+ "fossil_stalker": {
+  "arrow_x": 0.0,
+  "arrow_y": -108.0,
+  "bounds_h": 224.0,
+  "bounds_w": 274.0,
+  "scale": 0.25
+ },
+ "frog_knight": {
+  "arrow_x": 10.0,
+  "arrow_y": -137.0,
+  "bounds_h": 279.0,
+  "bounds_w": 318.0,
+  "scale": 0.15
+ },
+ "fuzzy_wurm_crawler": {
+  "arrow_x": 0.0,
+  "arrow_y": -80.0,
+  "bounds_h": 166.0,
+  "bounds_w": 272.0,
+  "scale": 0.35
+ },
+ "gas_bomb": {
+  "arrow_x": 3.0,
+  "arrow_y": -67.0,
+  "bounds_h": 149.0,
+  "bounds_w": 164.0,
+  "scale": 0.5
+ },
+ "globe_head": {
+  "arrow_x": 10.0,
+  "arrow_y": -205.0,
+  "bounds_h": 314.0,
+  "bounds_w": 222.0,
+  "scale": 0.15
+ },
+ "gremlin_merc": {
+  "arrow_x": 0.0,
+  "arrow_y": -163.0,
+  "bounds_h": 302.0,
+  "bounds_w": 280.0,
+  "scale": 0.32
+ },
+ "guardbot": {
+  "arrow_x": 0.0,
+  "arrow_y": -104.0,
+  "bounds_h": 185.0,
+  "bounds_w": 224.0,
+  "scale": 0.16
+ },
+ "hatchling": {
+  "arrow_x": 0.0,
+  "arrow_y": -59.0,
+  "bounds_h": 131.0,
+  "bounds_w": 114.0,
+  "scale": 0.275
+ },
+ "haunted_ship": {
+  "arrow_x": -34.0,
+  "arrow_y": -234.0,
+  "bounds_h": 454.0,
+  "bounds_w": 640.0,
+  "scale": 0.3
+ },
+ "hunter_killer": {
+  "arrow_x": 0.0,
+  "arrow_y": -169.0,
+  "bounds_h": 278.0,
+  "bounds_w": 534.0,
+  "scale": 0.275
+ },
+ "infested_guardian": {
+  "bounds_h": null,
+  "scale": 0.35
+ },
+ "infested_prism": {
+  "arrow_x": -4.0,
+  "arrow_y": -221.0,
+  "bounds_h": 358.0,
+  "bounds_w": 239.0,
+  "scale": 0.35
+ },
+ "infested_purifier": {
+  "bounds_h": null,
+  "scale": 0.35
+ },
+ "inklet": {
+  "arrow_x": 0.0,
+  "arrow_y": -93.0,
+  "bounds_h": 187.0,
+  "bounds_w": 140.0,
+  "scale": 0.337954
+ },
+ "ironclad": {
+  "arrow_x": 4.0,
+  "arrow_y": -168.0,
+  "bounds_h": 278.0,
+  "bounds_w": 242.0,
+  "scale": 0.28
+ },
+ "kaiser_crab": {
+  "bounds_h": null,
+  "scale": 0.5
+ },
+ "kaiser_crab_boss": {
+  "bounds_h": null,
+  "scale": 0.5
+ },
+ "kaiser_crab_boss_setup": {
+  "bounds_h": null,
+  "scale": 0.55
+ },
+ "kin_follower": {
+  "arrow_x": -1.0,
+  "arrow_y": -94.0,
+  "bounds_h": 200.0,
+  "bounds_w": 297.0,
+  "scale": 0.29
+ },
+ "kin_priest": {
+  "arrow_x": 5.0,
+  "arrow_y": -113.0,
+  "bounds_h": 275.0,
+  "bounds_w": 360.0,
+  "scale": 0.3
+ },
+ "knowledge_demon": {
+  "arrow_x": 0.0,
+  "arrow_y": -372.0,
+  "bounds_h": 642.0,
+  "bounds_w": 560.0,
+  "scale": 0.28
+ },
+ "lagavulin_matriarch": {
+  "arrow_x": 14.0,
+  "arrow_y": -222.0,
+  "bounds_h": 526.0,
+  "bounds_w": 773.0,
+  "scale": 0.3
+ },
+ "leaf_slime_m": {
+  "arrow_x": 0.0,
+  "arrow_y": -52.0,
+  "bounds_h": 143.0,
+  "bounds_w": 200.0,
+  "scale": 0.45
+ },
+ "leaf_slime_s": {
+  "arrow_x": -1.0,
+  "arrow_y": -40.0,
+  "bounds_h": 102.0,
+  "bounds_w": 154.0,
+  "scale": 0.273444
+ },
+ "living_fog": {
+  "arrow_x": 9.0,
+  "arrow_y": -158.0,
+  "bounds_h": 300.0,
+  "bounds_w": 302.0,
+  "scale": 0.6
+ },
+ "living_shield": {
+  "arrow_x": 1.0,
+  "arrow_y": -204.0,
+  "bounds_h": 400.0,
+  "bounds_w": 356.0,
+  "scale": 0.15
+ },
+ "louse_progenitor": {
+  "arrow_x": 0.0,
+  "arrow_y": -199.0,
+  "bounds_h": 367.0,
+  "bounds_w": 568.0,
+  "scale": 0.194175
+ },
+ "magi_knight": {
+  "arrow_x": -10.0,
+  "arrow_y": -193.0,
+  "bounds_h": 327.0,
+  "bounds_w": 220.0,
+  "scale": 0.142567
+ },
+ "mawler": {
+  "arrow_x": 0.0,
+  "arrow_y": -166.0,
+  "bounds_h": 327.0,
+  "bounds_w": 510.0,
+  "scale": 0.5
+ },
+ "mecha_knight": {
+  "arrow_x": 23.0,
+  "arrow_y": -355.0,
+  "bounds_h": 502.0,
+  "bounds_w": 660.0,
+  "scale": 0.15
+ },
+ "mysterious_knight": {
+  "arrow_x": -29.0,
+  "arrow_y": -278.0,
+  "bounds_h": 437.0,
+  "bounds_w": 492.0,
+  "scale": 0.17
+ },
+ "myte": {
+  "arrow_x": -8.0,
+  "arrow_y": -140.0,
+  "bounds_h": 254.0,
+  "bounds_w": 308.0,
+  "scale": 0.24
+ },
+ "necrobinder": {
+  "arrow_x": 3.0,
+  "arrow_y": -191.0,
+  "bounds_h": 270.0,
+  "bounds_w": 210.0,
+  "scale": 0.27
+ },
+ "nibbit": {
+  "arrow_x": 0.0,
+  "arrow_y": -72.0,
+  "bounds_h": 146.0,
+  "bounds_w": 270.0,
+  "scale": 0.28
+ },
+ "noisebot": {
+  "arrow_x": 0.0,
+  "arrow_y": -86.0,
+  "bounds_h": 174.0,
+  "bounds_w": 220.0,
+  "scale": 0.15
+ },
+ "osty": {
+  "arrow_x": -15.0,
+  "arrow_y": -109.0,
+  "bounds_h": 204.0,
+  "bounds_w": 232.0,
+  "scale": 0.26
+ },
+ "ovicopter": {
+  "arrow_x": -6.0,
+  "arrow_y": -269.0,
+  "bounds_h": 476.0,
+  "bounds_w": 403.0,
+  "scale": 0.3
+ },
+ "owl_magistrate": {
+  "arrow_x": -10.0,
+  "arrow_y": -214.0,
+  "bounds_h": 368.0,
+  "bounds_w": 504.0,
+  "scale": 0.13
+ },
+ "paels_legion": {
+  "arrow_x": 3.0,
+  "arrow_y": -42.0,
+  "bounds_h": 94.0,
+  "bounds_w": 154.0,
+  "scale": 0.25
+ },
+ "parafright": {
+  "arrow_x": 1.0,
+  "arrow_y": -187.0,
+  "bounds_h": 324.0,
+  "bounds_w": 333.0,
+  "scale": 0.3
+ },
+ "phantasmal_gardener": {
+  "arrow_x": 1.0,
+  "arrow_y": -180.0,
+  "bounds_h": 380.0,
+  "bounds_w": 208.0,
+  "scale": 0.3
+ },
+ "phrog_parasite": {
+  "arrow_x": 0.0,
+  "arrow_y": -300.0,
+  "bounds_h": 480.0,
+  "bounds_w": 504.0,
+  "scale": 0.314
+ },
+ "punch_construct": {
+  "arrow_x": 0.0,
+  "arrow_y": -174.0,
+  "bounds_h": 306.0,
+  "bounds_w": 272.0,
+  "scale": 0.32
+ },
+ "queen": {
+  "arrow_x": -6.0,
+  "arrow_y": -238.0,
+  "bounds_h": 497.0,
+  "bounds_w": 316.0,
+  "scale": 0.14
+ },
+ "regent": {
+  "arrow_x": 0.0,
+  "arrow_y": -178.0,
+  "bounds_h": 335.0,
+  "bounds_w": 230.0,
+  "scale": 0.29
+ },
+ "rocket": {
+  "arrow_x": 2.0,
+  "arrow_y": -200.0,
+  "bounds_h": 331.0,
+  "bounds_w": 431.0,
+  "scale": -1.5
+ },
+ "scroll_of_biting": {
+  "arrow_x": -1.0,
+  "arrow_y": -80.0,
+  "bounds_h": 166.0,
+  "bounds_w": 183.0,
+  "scale": 0.27
+ },
+ "seapunk": {
+  "arrow_x": 0.0,
+  "arrow_y": -74.0,
+  "bounds_h": 212.0,
+  "bounds_w": 200.0,
+  "scale": 0.255959
+ },
+ "sewer_clam": {
+  "arrow_x": -1.0,
+  "arrow_y": -119.0,
+  "bounds_h": 337.0,
+  "bounds_w": 363.0,
+  "scale": 0.25
+ },
+ "shrinker_beetle": {
+  "arrow_x": 0.0,
+  "arrow_y": -68.0,
+  "bounds_h": 161.0,
+  "bounds_w": 240.0,
+  "scale": 0.25
+ },
+ "silent": {
+  "arrow_x": 0.0,
+  "arrow_y": -146.0,
+  "bounds_h": 244.0,
+  "bounds_w": 244.0,
+  "scale": 0.29
+ },
+ "skulking_colony": {
+  "arrow_x": 20.0,
+  "arrow_y": -288.0,
+  "bounds_h": 437.0,
+  "bounds_w": 335.0,
+  "scale": 0.488
+ },
+ "slimed_berserker": {
+  "arrow_x": -9.0,
+  "arrow_y": -192.0,
+  "bounds_h": 360.0,
+  "bounds_w": 640.0,
+  "scale": 0.15
+ },
+ "slithering_strangler": {
+  "arrow_x": 0.0,
+  "arrow_y": -102.0,
+  "bounds_h": 220.0,
+  "bounds_w": 198.0,
+  "scale": 0.3
+ },
+ "sludge_spinner": {
+  "arrow_x": 0.0,
+  "arrow_y": -175.0,
+  "bounds_h": 246.0,
+  "bounds_w": 192.0,
+  "scale": 0.25
+ },
+ "slumbering_beetle": {
+  "arrow_x": 28.0,
+  "arrow_y": -177.0,
+  "bounds_h": 368.0,
+  "bounds_w": 760.0,
+  "scale": 0.3
+ },
+ "snapping_jaxfruit": {
+  "arrow_x": 0.0,
+  "arrow_y": -82.0,
+  "bounds_h": 254.0,
+  "bounds_w": 230.0,
+  "scale": 0.3
+ },
+ "sneaky_gremlin": {
+  "arrow_x": 0.0,
+  "arrow_y": -72.0,
+  "bounds_h": 167.0,
+  "bounds_w": 200.0,
+  "scale": 0.3
+ },
+ "soul_fysh": {
+  "arrow_x": -1.0,
+  "arrow_y": -212.0,
+  "bounds_h": 436.0,
+  "bounds_w": 484.0,
+  "scale": 0.25
+ },
+ "soul_nexus": {
+  "arrow_x": 0.0,
+  "arrow_y": -232.0,
+  "bounds_h": 419.0,
+  "bounds_w": 384.0,
+  "scale": 0.3
+ },
+ "spectral_knight": {
+  "arrow_x": 1.0,
+  "arrow_y": -143.0,
+  "bounds_h": 330.0,
+  "bounds_w": 364.0,
+  "scale": 0.22
+ },
+ "spiny_toad": {
+  "arrow_x": 0.0,
+  "arrow_y": -208.0,
+  "bounds_h": 414.0,
+  "bounds_w": 560.0,
+  "scale": 0.275
+ },
+ "stabbot": {
+  "arrow_x": 0.0,
+  "arrow_y": -79.0,
+  "bounds_h": 180.0,
+  "bounds_w": 220.0,
+  "scale": 0.16
+ },
+ "terror_eel": {
+  "arrow_x": 0.0,
+  "arrow_y": -196.0,
+  "bounds_h": 357.0,
+  "bounds_w": 712.0,
+  "scale": 0.2
+ },
+ "test_subject": {
+  "arrow_x": -2.0,
+  "arrow_y": -155.0,
+  "bounds_h": 292.0,
+  "bounds_w": 474.0,
+  "scale": 0.3
+ },
+ "the_adversary_mk_one": {
+  "arrow_x": 0.0,
+  "arrow_y": -261.0,
+  "bounds_h": 515.0,
+  "bounds_w": 492.0,
+  "scale": 2.495
+ },
+ "the_adversary_mk_three": {
+  "arrow_x": 0.0,
+  "arrow_y": -261.0,
+  "bounds_h": 515.0,
+  "bounds_w": 492.0,
+  "scale": 2.495
+ },
+ "the_adversary_mk_two": {
+  "arrow_x": 0.0,
+  "arrow_y": -261.0,
+  "bounds_h": 515.0,
+  "bounds_w": 492.0,
+  "scale": 2.495
+ },
+ "the_forgotten": {
+  "arrow_x": 1.0,
+  "arrow_y": -183.0,
+  "bounds_h": 342.0,
+  "bounds_w": 250.0,
+  "scale": 0.3
+ },
+ "the_insatiable": {
+  "arrow_x": 1.0,
+  "arrow_y": -214.0,
+  "bounds_h": 472.0,
+  "bounds_w": 468.0,
+  "scale": 0.35
+ },
+ "the_lost": {
+  "arrow_x": 0.0,
+  "arrow_y": -191.0,
+  "bounds_h": 322.0,
+  "bounds_w": 175.0,
+  "scale": 0.3
+ },
+ "the_obscura": {
+  "arrow_x": -1.0,
+  "arrow_y": -95.0,
+  "bounds_h": 218.0,
+  "bounds_w": 333.0,
+  "scale": 0.27
+ },
+ "the_spear": {
+  "arrow_x": -3.0,
+  "arrow_y": -198.0,
+  "bounds_h": 269.0,
+  "bounds_w": 269.0,
+  "scale": 0.2755
+ },
+ "thieving_hopper": {
+  "arrow_x": 0.0,
+  "arrow_y": -130.0,
+  "bounds_h": 268.0,
+  "bounds_w": 274.0,
+  "scale": 0.25
+ },
+ "toadpole": {
+  "arrow_x": -17.0,
+  "arrow_y": -92.0,
+  "bounds_h": 160.0,
+  "bounds_w": 300.0,
+  "scale": 0.4
+ },
+ "torch_head_amalgam": {
+  "arrow_x": 0.0,
+  "arrow_y": -160.0,
+  "bounds_h": 316.0,
+  "bounds_w": 350.0,
+  "scale": 0.15
+ },
+ "tough_egg": {
+  "arrow_x": 0.0,
+  "arrow_y": -44.0,
+  "bounds_h": 96.0,
+  "bounds_w": 108.0,
+  "scale": 0.25
+ },
+ "tracker_ruby_raider": {
+  "arrow_x": 0.0,
+  "arrow_y": -124.0,
+  "bounds_h": 236.0,
+  "bounds_w": 303.0,
+  "scale": 0.2
+ },
+ "tunneler": {
+  "arrow_x": -6.0,
+  "arrow_y": -112.0,
+  "bounds_h": 201.0,
+  "bounds_w": 256.0,
+  "scale": 0.14838
+ },
+ "turret_operator": {
+  "arrow_x": 12.0,
+  "arrow_y": -111.0,
+  "bounds_h": 220.0,
+  "bounds_w": 280.0,
+  "scale": 0.15
+ },
+ "twig_slime_m": {
+  "arrow_x": 0.0,
+  "arrow_y": -72.0,
+  "bounds_h": 166.0,
+  "bounds_w": 212.0,
+  "scale": 0.5
+ },
+ "twig_slime_s": {
+  "arrow_x": 0.0,
+  "arrow_y": -45.0,
+  "bounds_h": 106.0,
+  "bounds_w": 140.0,
+  "scale": 0.275
+ },
+ "two_tailed_rat": {
+  "arrow_x": 0.0,
+  "arrow_y": -126.0,
+  "bounds_h": 214.0,
+  "bounds_w": 200.0,
+  "scale": 0.33
+ },
+ "vantom": {
+  "arrow_x": 22.0,
+  "arrow_y": -252.0,
+  "bounds_h": 441.0,
+  "bounds_w": 404.0,
+  "scale": 0.25
+ },
+ "vine_shambler": {
+  "arrow_x": 0.0,
+  "arrow_y": -162.0,
+  "bounds_h": 325.0,
+  "bounds_w": 424.0,
+  "scale": 0.3
+ },
+ "waterfall_giant": {
+  "arrow_x": 2.0,
+  "arrow_y": -280.0,
+  "bounds_h": 504.0,
+  "bounds_w": 610.0,
+  "scale": 0.225
+ },
+ "wriggler": {
+  "arrow_x": 0.0,
+  "arrow_y": -64.0,
+  "bounds_h": 148.0,
+  "bounds_w": 180.0,
+  "scale": 0.214161
+ },
+ "zapbot": {
+  "arrow_x": 0.0,
+  "arrow_y": -100.0,
+  "bounds_h": 194.0,
+  "bounds_w": 200.0,
+  "scale": 0.15
+ }
+}

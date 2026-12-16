@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    EnemiesMind v0.1.0: Standalone .NET 9 C# mod for Slay the Spire 2 (v0.111.1).
+    Plain Microsoft.NET.Sdk (has_pck: false, zero BaseLib dependency) so it runs
+    standalone OR alongside SpireMentor + BaseLib.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>true</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RootNamespace>EnemiesMind</RootNamespace>
+    <AssemblyName>EnemiesMind</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <NoWarn>$(NoWarn);MSB3270</NoWarn>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <SteamRoot>$(registry:HKEY_CURRENT_USER\Software\Valve\Steam@SteamPath)</SteamRoot>
+    <SteamRoot Condition="'$(SteamRoot)' == ''">D:/Steam</SteamRoot>
+    <STS2_GAME_DIR Condition="'$(STS2_GAME_DIR)' == '' and Exists('D:/Steam/steamapps/common/Slay the Spire 2/data_sts2_windows_x86_64/sts2.dll')">D:/Steam/steamapps/common/Slay the Spire 2</STS2_GAME_DIR>
+    <STS2_GAME_DIR Condition="'$(STS2_GAME_DIR)' == ''">$(SteamRoot)/steamapps/common/Slay the Spire 2</STS2_GAME_DIR>
+    <Sts2DataDir>$(STS2_GAME_DIR)/data_sts2_windows_x86_64</Sts2DataDir>
+  </PropertyGroup>
+
+  <Target Name="CheckGamePaths" BeforeTargets="Build;Restore">
+    <Error
+        Text="Slay the Spire 2 game data not found at '$(Sts2DataDir)'. Pass -p:STS2_GAME_DIR=&quot;D:/Steam/steamapps/common/Slay the Spire 2&quot;."
+        Condition="!Exists('$(Sts2DataDir)/sts2.dll')" />
+  </Target>
+
+  <ItemGroup Condition="Exists('$(Sts2DataDir)')">
+    <Reference Include="sts2">
+      <HintPath>$(Sts2DataDir)/sts2.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(Sts2DataDir)/0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="GodotSharp">
+      <HintPath>$(Sts2DataDir)/GodotSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
