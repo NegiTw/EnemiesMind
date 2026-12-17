@@ -1,5 +1,9 @@
 # EnemiesMind
 
+[![GitHub Release](https://img.shields.io/github/v/release/NegiTw/EnemiesMind?label=Release&color=brightgreen)](https://github.com/NegiTw/EnemiesMind/releases/latest)
+[![Steam Workshop](https://img.shields.io/badge/Steam%20Workshop-EnemiesMind-1b2838?logo=steam&logoColor=white)](https://steamcommunity.com/sharedfiles/filedetails/?id=3857439838)
+[![YouTube](https://img.shields.io/badge/YouTube-Mod%20Showcase-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@NegiTinward)
+
 **EnemiesMind v0.2.0** is an open-source, zero-cheat neural Enemy AI & Adaptive Ambush mod for **Slay the Spire 2** (`sts2.dll v0.111.1`), backed by a native Rust inference + 1-ply lookahead engine (`enemiesmind_native.dll`) and a high-throughput Rust RL simulator (`sts2-py` / `sts2_rs_em`).
 
 ---
